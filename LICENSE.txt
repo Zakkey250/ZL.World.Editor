@@ -1,0 +1,16 @@
+ZL World Editor
+Copyright © 2026 Zakkey250. All rights reserved.
+
+正規の配布元から取得した ZL World Editor を、利用者自身の環境にインストールして使用できます。
+権利者の事前の書面による許可なく、本アプリの独自部分を、ソースコード・バイナリ・
+インストーラー・改変版・同梱物を含むいかなる形態でも、第三者に再配布、転載、
+再公開、ミラー配信、販売することを禁じます。
+
+You may install and use a copy of ZL World Editor obtained from an authorized
+source on your own systems. Without prior written permission from the copyright
+holder, you may not redistribute, repost, republish, mirror, or sell any original
+part of the application in any form, including source code, binaries, installers,
+modified versions, or bundled copies.
+
+第三者コンポーネントには、それぞれに付属するライセンスが適用されます。
+Third-party components are governed by their accompanying licenses.
