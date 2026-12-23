@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "world-to-mw",
+  "name": "World / United to MW 1.0.0",
+  "version": "1.0.0",
+  "sourceGame": "world",
+  "targetGame": "mw",
+  "format": "zl-project@1",
+  "requiresTarget": true,
+  "projectExport": true,
+  "managedAssembly": "runtime/ZL.Native.World.Module.dll",
+  "requirements": [
+    {
+      "id": "world-carbon-original", "name": "Need for Speed Carbon", "required": true, "sourceVariants": ["world", "world-united"],
+      "purpose": "Original World and World United pursuit conversion checks Carbon engine commands and camera resources. No alternate game or unverified fallback. Omission blocks this conversion.",
+      "alternatives": [{ "id": "carbon-original", "name": "Carbon original game files", "kind": "game", "files": [
+        { "path": "speed.exe", "sha256": ["590239474994375c56c4675839ed8ed23bae76e3c0aad2d5ccdb8ec1883b2ac7"] },
+        { "path": "GLOBAL/GLOBALB.BUN", "sha256": ["deb5077ac7f3edf6b40dcc84f1d897c5119c02c878841afd5247c7fef20dd746"] },
+        { "path": "GLOBAL/InGameB.bun", "sha256": ["8bcbf47c393c14128e2467751465e94639d549442076d7670549584aa71baac3"] },
+        { "path": "GLOBAL/InGameC.bun", "sha256": ["26aa4a2ed4430c48db23e9fc0f12c885baccb140e3d7a76b34e7c7757ed0f3ae"] }
+      ] }]
+    },
+    {
+      "id": "world-carbon-pursuit-pack", "name": "RC7 Carbon pursuit reference", "required": true, "sourceVariants": ["world", "world-united"],
+      "purpose": "RC7 r33 Carbon-only sequence, route and camera reference. Camera locations are read from World. No W2C world input or alternate pack. Omission blocks pursuit conversion.",
+      "alternatives": [{ "id": "rc7-world-carbon", "name": "RC7 Resources/Carbon.w2pack", "kind": "resource-pack", "files": [
+        { "path": "Resources/Carbon.w2pack", "sha256": ["9e9218833ac3ae7c0863d273fdfc8a773f5329ae45349a94db8e3484ac66ba5a"] }
+      ] }]
+    },
+    {
+      "id": "rc7-engine", "name": "W2CtoMW RC7 r33", "required": true, "sourceVariants": ["w2c"],
+      "purpose": "Verified standalone RC7 r33 converter folder with its original runtime and tools",
+      "alternatives": [{ "id": "rc7-r33", "name": "W2CtoMW 2.0.0 RC7 r33", "kind": "mod", "files": [
+        { "path": "W2C-to-MW-Converter.exe", "sha256": ["54b5ca10bd3509c9b569e407096117e77f92e49a6143a2bde174221b68070f61"] },
+        { "path": "_internal/compiler-identity.json", "sha256": ["00f6b739337c7412b720d84756c813780e120704f085e7f73db20b59893d2a08"] },
+        { "path": "_internal/camera-decoder/python.exe", "sha256": ["805fd29612c221ebea570d372ec5ed46093c25a1033f1765de9b2f8103868886"] },
+        { "path": "_internal/bin/SourceWorld.exe", "sha256": ["001c6c375122902cafa8755367f925946c5675f3b03f4d63b79f9a31fa6b53cc"] },
+        { "path": "_internal/bin/BakeRc7Geometry.exe", "sha256": ["bbc8debde71049f690b049a1e010176bf0cdb65ed81d02485a89aee3bfa22538"] },
+        { "path": "_internal/bin/W2CMWPublic.asi", "sha256": ["4e7058fbeb1d877fdbe5a789879374d35f5d050a382f3ea496a919e60683aa18"] },
+        { "path": "_internal/bin/rc7/united/W2CMWPublic.asi", "sha256": ["4e7058fbeb1d877fdbe5a789879374d35f5d050a382f3ea496a919e60683aa18"] },
+        { "path": "_internal/rc7-native/tricity-ground-materials.json.z", "sha256": ["0cdc8613afdaa62f90d82f97183b28b19a8280071b9e5f4e47c71ad20a11558b"] }
+      ] }]
+    },
+    {
+      "id": "mw-reference", "name": "Most Wanted 1.3 EN", "required": false, "sourceVariants": ["w2c"],
+      "purpose": "Unmodified MW resource reference for a modified target. When omitted the target must pass RC7's stock reference checks.",
+      "alternatives": [{ "id": "mw", "name": "MW 1.3 EN", "kind": "game", "files": [
+        { "path": "TRACKS/L2RA.BUN", "sha256": ["b4da68460c9f642c76e2d603d3d50c6036f0c393bbdb11c7cb5ed690f7fd70d8"] },
+        { "path": "TRACKS/STREAML2RA.BUN", "sha256": ["15016611bcb7511d255c092321f87c659b101910c054aba8b750d722036c111a"] },
+        { "path": "GLOBAL/InGameA.bun", "sha256": ["f65f05ef2ccea60a284af6c26923e55a95161f9ace7390dbbf237b964950b51d"] },
+        { "path": "GLOBAL/attributes.bin", "sha256": ["548068bef42e4b285cf150c3d6179bc689556f4850ae71fb3ef503b1f520485f"] },
+        { "path": "GLOBAL/fe_attrib.bin", "sha256": ["62cdbcf9e406dcb2c397d33ed0452da16ba2555b856696cc4e29fb349ad1436c"] },
+        { "path": "GLOBAL/gameplay.bin", "sha256": ["6eb317c578ab44176fa0bdd2d1b530bf4dfbae0f648980ee3af72212ae391314"] },
+        { "path": "GLOBAL/gameplay.lzc", "sha256": ["33d5bb2631db6691d6651738c0f2746233dea673dc1f436e5973e741084d8559"] }
+      ] }]
+    },
+    {
+      "id": "carbon-pack", "name": "RC7 Carbon", "required": false, "sourceVariants": ["w2c"],
+      "purpose": "Converted Carbon pursuit and material resources. Omit to use the RC7 configuration without Carbon resources.",
+      "alternatives": [{ "id": "rc7-carbon", "name": "RC7 Resources/Carbon.w2pack", "kind": "resource-pack", "files": [
+        { "path": "Resources/Carbon.w2pack", "sha256": ["9e9218833ac3ae7c0863d273fdfc8a773f5329ae45349a94db8e3484ac66ba5a"] }
+      ] }]
+    },
+    {
+      "id": "undercover-pack", "name": "RC7 Undercover", "required": false, "sourceVariants": ["w2c"],
+      "purpose": "Converted TriCityBay world, collision and map assets. Omit to leave TriCityBay out.",
+      "alternatives": [{ "id": "rc7-undercover", "name": "RC7 Resources/Undercover.w2pack", "kind": "resource-pack", "files": [
+        { "path": "Resources/Undercover.w2pack", "sha256": ["7309ce1f1c6024d08c92a182aa833322f3993013b1b1d43d39de25dbebf5f034"] }
+      ] }]
+    },
+    {
+      "id": "world-united", "name": "World United", "required": false, "sourceVariants": ["w2c"],
+      "purpose": "Optional World United originals for the additional districts and routes. RC7 validates each required member. Omit for the standard road configuration.",
+      "alternatives": [
+        { "id": "united-originals", "name": "Extracted World United originals", "kind": "mod", "files": [
+          { "path": "tracks/l5ra.bun", "sha256": ["e8bdc07661d7e8161b3c4008171ace062ec489feb16974f21964b163e2448ac2"] },
+          { "path": "Media/map_textures/worldmap_texture_mapgadget.png", "sha256": ["37d11d95c162a43861cc9a4688cecb065a065c4b0419ee8c242302aad53ca2da"] }
+        ] },
+        { "id": "united-cache", "name": "Supported World United MOD cache", "kind": "mod", "files": [
+          { "path": "Tracks.mods", "sha256": ["098d30ea107292a5b184ed139879d6f3ea41a468f8b4ef615c6b7f9d7aac218b"] },
+          { "path": "Media_map_textures.mods", "sha256": ["213f9372b3663bb36fe12489b660bfd07f3931b7533cb5b4c49287c89f984f53"] }
+        ] }
+      ]
+    }
+  ]
+}

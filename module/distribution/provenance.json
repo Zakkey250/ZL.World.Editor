@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "baseline": "W2CtoMW beta 0.1.0",
+  "hotfixIncluded": false,
+  "originalExeSha256": "2eb143c1dfadf17a3f9120f97fa878787913e6b8304c6a0a92363cba38b0ab6c",
+  "sourceZipSha256": "df3f6ae0af084edd878ce2cca780006d2b6b0dc07bb4a24420dc80ddf0fda1b3",
+  "allFrozenPyzModulesUnchanged": true,
+  "baselineRuntimeFiles": 1288,
+  "baselineSourceFiles": 374,
+  "frontendCodeChange": "desktop entry replaced only; shared-runtime path option and PE checksum updated",
+  "newAdapter": "converter/W2CtoMW/_engine/beta_adapter.py",
+  "frontends": {
+    "unpacker/W2C/Beta010Module.exe": "40f780527af0eed9932977a89bde97b652802c15c780a51de1b5eb3b689e574f",
+    "unpacker/Undercover/Beta010Module.exe": "40f780527af0eed9932977a89bde97b652802c15c780a51de1b5eb3b689e574f",
+    "converter/W2CtoMW/Beta010Module.exe": "40f780527af0eed9932977a89bde97b652802c15c780a51de1b5eb3b689e574f",
+    "converter/UndercovertoMW/Beta010Module.exe": "40f780527af0eed9932977a89bde97b652802c15c780a51de1b5eb3b689e574f"
+  },
+  "vendorEnumSha256": "9e485a7e8b01fa49a87f22365902a79a68f4a9edc8c928e99a928b80cc485764",
+  "projectExportSupported": false,
+  "adapterSha256": "a9d8cb7c8f4c68f5f73c060c31061b470848d2e249c4197fd697af1a6516ffb1",
+  "editorModulesDetected": {
+    "unpackers": 2,
+    "converters": 2,
+    "issues": 0
+  }
+}

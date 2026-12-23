@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "native-export-ug2",
+  "name": "ZL Native ug2",
+  "sourceGame": "ug2",
+  "targetGame": "ug2",
+  "format": "zl-project@1",
+  "requiresTarget": true,
+  "projectExport": true,
+  "managedAssembly": "runtime/ZL.Native.World.Module.dll"
+}

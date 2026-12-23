@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "sourceVariant": "world",
+  "sourceMasterSha256": "b5da10495563992a107fe73cc3e65ab7ffea76ae942e11e2f1927abc5bb6677d",
+  "targetMasterSha256": "b4da68460c9f642c76e2d603d3d50c6036f0c393bbdb11c7cb5ed690f7fd70d8",
+  "targetRoadSha256": "c6f46e7ed559ab241d4fe365abd9dcca030795379b58411edf0b850f27333ce1",
+  "targetExecutableSha256": "b248271bf8eac8c9b283b8c95e3add672b713bf529b05f1780e58268493b9d06",
+  "buildId": "2eefd9bca486072edcad0026a3fa086d553637b3279a0868a409e8d44d6852bb",
+  "pages": 5283,
+  "nativePlacements": 21274,
+  "omitSanJuan": false,
+  "files": [
+    {
+      "path": "ZL.World.Loader.asi",
+      "bytes": 1923584,
+      "sha256": "7da1780f1fe203654ff86cb0fc83307a7e867f6e57ad040ddb50e95eb3b74130"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/mount.json",
+      "bytes": 337,
+      "sha256": "f969c25c0732d68e217e064d5517959b7a465e1e6cea75566d0b5c838208a9e6"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/AnimatedTextures/animated-textures.bin",
+      "bytes": 1668268,
+      "sha256": "3282835db27309306afc3d3e7faa018e4d737e6e158135f4db864cfd9ba66432"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/AnimatedTextures/animated-textures.json",
+      "bytes": 255,
+      "sha256": "928818b8a7d4731e17d94501fb5300e7a10feec592bf112970dd9955fbe1f467"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/contact-omission.json",
+      "bytes": 501,
+      "sha256": "d30dc18344f803310fe54052ef6c4504bc60da30ceedad353d863510633d7555"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Emitters/emitters.bin",
+      "bytes": 241408,
+      "sha256": "12391e359f498bc3e56f5274eda99b52d3c27a4512e1903fd78d8087cb102822"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Emitters/emitters.json",
+      "bytes": 338,
+      "sha256": "3161a0376680938dc78c33f4559a6256c82db0dabff8fd756648ecec73bd682c"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Illumination/flare-visibility.bin",
+      "bytes": 1714568,
+      "sha256": "e7b10e010eaa51273ef6864f16d2e51f8878fd161ebf413ef9636b6f5ec6f21d"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Illumination/flares.bin",
+      "bytes": 658376,
+      "sha256": "ae0ccacec785a053b13d2bae29eecf90f1e26328194be053c7a4b8d324ce4e20"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Illumination/illumination.json",
+      "bytes": 517,
+      "sha256": "2be1d168509581eebb571d77fe5c1784db66827567bc6141dec4afdcba9844f8"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Illumination/lights.bin",
+      "bytes": 1037468,
+      "sha256": "227f3610b2306fd84edf32a3075b44facda11b87f9ca1b9fd1e0823c499b18b8"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Illumination/weather-zones.bin",
+      "bytes": 24188,
+      "sha256": "a4362bb44fc17ea051598e522ca85c4f96e2edb308473d15f5c370852a614e35"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/LightSurfaces/models.bin",
+      "bytes": 247008,
+      "sha256": "bcd22a8118c9f1502b1bbd2109f1892068fc4d33c530f6da568b62668d97780f"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/LightSurfaces/surfaces.bin",
+      "bytes": 823112,
+      "sha256": "e5375daf3abe9fb4e6708b45dbfc562a1b771745738c86415f1656fefc47d4e9"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/LightSurfaces/surfaces.json",
+      "bytes": 437,
+      "sha256": "9c3a449edf0089a056a95b6128ebfcad99123092c50fb729ee93a14c5b4c5e7b"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Motions/models.bin",
+      "bytes": 740080,
+      "sha256": "88d38386e6d80cac87c32d78e081e43012fcfdef4e23f6eec06d2d86772173c1"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Motions/motions.bin",
+      "bytes": 6648516,
+      "sha256": "80314d8759890fa99187ede9e5b75d4ba451917f830f2bf9d55012b937e3450f"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Motions/motions.json",
+      "bytes": 521,
+      "sha256": "1c415769c817fa1955fc4f8e6bb841eee374c5f4bec46f945cf9a4c7b64c73d1"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Motions/textures.bin",
+      "bytes": 1826104,
+      "sha256": "f44d720bce91f8df3419e1b98eaad8c1a61f6c6b6bbe53a4a5d70418f9c8e0a6"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/districts.json",
+      "bytes": 1052,
+      "sha256": "1ce55e2ce86c9f1213e013bfdfb4631210465e7a277b7020d20f9d636821e102"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/L5RA.symbols.json",
+      "bytes": 4780,
+      "sha256": "d26dd23474d303badb8f90cfe23fdd166f146715fe75c4a5a71ff562d145374d"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/L5RA.w2i",
+      "bytes": 7016,
+      "sha256": "c59ee7a2352d0948383ff585cdc9b21e830275404d13ec5f502c7f21da4fd856"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/L5RA.w2m",
+      "bytes": 41338672,
+      "sha256": "7ffb8d6719b9590d19d53e04de0282bfb014a9d3b56d0434c1f3753e150c7e04"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/manifest.json",
+      "bytes": 520,
+      "sha256": "c263492bf153fdb203319fe7edee8c6d96ee0b28990f2ffc378110ba644c0276"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/mw-toll-textures.bin",
+      "bytes": 91904,
+      "sha256": "60cbc93ced5abd2a3b653639031a95a96fcc00f62e518e7db6dad571fa34b2f6"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/mw-tolls.bin",
+      "bytes": 73688,
+      "sha256": "5f429d65cd0111082f9c892d2e910b570ab7c081d577356b818a8edf8fa209b1"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/palmont-districts.bin",
+      "bytes": 10916,
+      "sha256": "ce3caf2b158263947cadd69539bba846358bdb9633f7a530b633157498a1cb50"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/prop-mask.bin",
+      "bytes": 30849228,
+      "sha256": "6202a684036cf0ef7245704c1b7df7f2b951069c5e32b4231660289c70160c3e"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/prop-textures.bin",
+      "bytes": 23692672,
+      "sha256": "dc8b73aef2de83b53cc99686defbaf6b00434e957698d91e148eafdded70935e"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/sequence-particle-textures.bin",
+      "bytes": 116224,
+      "sha256": "ec1af94ef6c148d027bed446b789d686737362a35f7165c911564f699b6c49ee"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/STREAML5RA.w2d",
+      "bytes": 256,
+      "sha256": "777255c919d6764f4e8ddde704253c2e9197cfd09ee1c9fae9bf993b4629b222"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/OriginalWorld/world-city-coverage.bin",
+      "bytes": 154441,
+      "sha256": "628d9013b37584c32112708d34ac5d02e6496973638ff3f7ed8dd769faf74cef"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/pursuit-markers.bin",
+      "bytes": 1744,
+      "sha256": "8f3c48dc5191efc4727f22e34fd1137b589e807bf75982b9baaafaee9f9da705"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Sway/models.bin",
+      "bytes": 1178716,
+      "sha256": "03cce4921d882fde0cb43e5cba1da305259bfdadc0096b296da2edb61f74f3f9"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Sway/placements.bin",
+      "bytes": 1310200,
+      "sha256": "d3062196d70955e09bc10b90ed914cf81f9e90b90e7949c3e21a6cf2039b8b87"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Sway/suppression.bin",
+      "bytes": 38691712,
+      "sha256": "5fa4347c7f80d3cdebf44f6bf963311fad82ff26f0b033d59a12c631360407a4"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/Sway/sway.json",
+      "bytes": 516,
+      "sha256": "6d86dac270ca93df1457583cf5a791d64ba94b05e0b7de37ed2df33e3f52bdd8"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/world-map.bin",
+      "bytes": 4195072,
+      "sha256": "54659386aa6afebda1f7e76f1efa22b7aa30a334ba6e17f934f9ac2ac6ad97f6"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/world-map.json",
+      "bytes": 1105,
+      "sha256": "d2698c3d9681ca17b338e49bb833dcecf2ef0f289bc7d25bd68f5f1360982462"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/world-radar.bin",
+      "bytes": 4205312,
+      "sha256": "0633e31a241a336fbe97166944f4cea6956f777d47400a8dbe03ce8ee9a9d1c1"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/Native/world-radar.json",
+      "bytes": 511,
+      "sha256": "095a4fe6a8135f400570b9ac16541fc641cc2b4f356042c41314d36a1cdad067"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/World/L5RA.symbols.json",
+      "bytes": 1733001,
+      "sha256": "d39f0f87e8556e03c5a049586b773acc00bcc08f49eded6972ab881d836e833b"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/World/L5RA.w2i",
+      "bytes": 5183880,
+      "sha256": "8e6e926243430b71314f803108b78ec9fbad6c64952feb16e8311efbcef9a6c0"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/World/L5RA.w2m",
+      "bytes": 40658704,
+      "sha256": "dd8e751afbba81de21439132b8a099c540dab5f19cc7da731ea091d5991965d4"
+    },
+    {
+      "path": "ZL.World.Loader/WorldPort/World/STREAML5RA.w2d",
+      "bytes": 1336259805,
+      "sha256": "7e8724a79a96817642ddfbb9450650e591d86e91855e32f3e30b396bd3e8af31"
+    }
+  ]
+}

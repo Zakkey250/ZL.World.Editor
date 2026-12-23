@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "nfs-hpr-to-mw",
+  "name": "Hot Pursuit Remastered → Most Wanted (2005)",
+  "sourceGame": "hpr",
+  "targetGame": "mw",
+  "format": "zl-world-mesh@1",
+  "requiresTarget": true,
+  "projectExport": true,
+  "managedAssembly": "runtime/ZL.Native.World.Module.dll"
+}

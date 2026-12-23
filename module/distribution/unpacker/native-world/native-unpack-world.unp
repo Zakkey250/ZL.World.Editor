@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "native-unpack-world",
+  "name": "NFS World 1.0.0",
+  "version": "1.0.0",
+  "sourceGame": "world",
+  "format": "zl-world-mesh@1",
+  "managedAssembly": "runtime/ZL.Native.World.Module.dll"
+}

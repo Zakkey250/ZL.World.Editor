@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <FrsRoadBuilderDirectory>$(MSBuildThisFileDirectory)</FrsRoadBuilderDirectory>
+    <FrsRoadBuilderOutput>$(BaseIntermediateOutputPath)road-builder\$(Configuration)\ZL.FrsRoadBuilder.dll</FrsRoadBuilderOutput>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrsRoadBuilderSource Include="$(FrsRoadBuilderDirectory)FrsRoadBuilder.cpp;$(FrsRoadBuilderDirectory)Build-FrsRoadBuilder.ps1;$(MSBuildThisFileFullPath);$(FrsRoadBuilderDirectory)vendor\**\*.cpp;$(FrsRoadBuilderDirectory)vendor\**\*.h;$(FrsRoadBuilderDirectory)vendor\**\*.hpp;$(FrsRoadBuilderDirectory)vendor\**\*.inl" />
+    <Content Include="$(FrsRoadBuilderOutput)" Link="ZL.FrsRoadBuilder.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="BuildFrsRoadBuilder" BeforeTargets="PrepareForBuild;ComputeFilesToPublish"
+          Condition="'$(DesignTimeBuild)' != 'true'" Inputs="@(FrsRoadBuilderSource)" Outputs="$(FrsRoadBuilderOutput)">
+    <Exec Command="powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File &quot;$(FrsRoadBuilderDirectory)Build-FrsRoadBuilder.ps1&quot; -Destination &quot;$(FrsRoadBuilderOutput)&quot;" />
+  </Target>
+</Project>

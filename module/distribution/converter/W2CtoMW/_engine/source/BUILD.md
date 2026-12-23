@@ -1,0 +1,11 @@
+# Build W2CtoMW β 0.1.0
+
+The desktop converter uses CPython 3.12 x64 with Tk. The Win32 ASI and the geometry repacker are built with MSVC v143 and the Windows SDK. The ASI also uses the D3DX9 headers from Microsoft.DXSDK.D3DX and NFSPluginSDK at revision `d238bdffc648498840d17133edb256fa0310d355`. Place the SDK source under `third_party/NFSPluginSDK`. The source importer and vault helper use .NET. The importer uses the revisions in `tools/sourceworld.lock.json`, following the dependency layout in `compiler/source-world/SourceWorld.csproj`. The vault helper uses the local reference assemblies listed in `compiler/public-vault/PublicVault.csproj`.
+
+Build the repacker with `msbuild compiler/native/Repack.vcxproj /p:Configuration=Release /p:Platform=x64`. For the ASI, prepare the generated headers and run `msbuild runtime/game-mw13/W2CMWv2.vcxproj /p:Configuration=Release /p:Platform=Win32 /p:W2CPublic=true` with `/p:D3DXInclude` set to the D3DX9 include directory.
+
+The public source tree omits generated shaders, converted model and collision data, maps, world archives and packs. A complete binary rebuild needs the matching local generation inputs and generated headers for the native build, the geometry baker, the verified helper binaries and camera interpreter, and the world edit recipes. The matching binary release provides the runtime inputs under `_internal` and the two converted packs under `Resources`. Keep the generated files and original game/mod files outside public Git. The source checkout alone cannot produce the complete binary ZIP.
+
+`tools/Build-PublicConverterDesktop.ps1` lists the Python versions and packaging input locations. Supply the local release profile named `rc7-current.json`, the verified standard and United runtime folders and the approved converter images through the local art folder. Use `-DistributionBuild` to omit the private profile from the binary package. Keep the Carbon and Undercover packs separate under `Resources`.
+
+Verify the assembled ZIP with `tools/verify_public_converter_zip.py` and its release manifest. Run the frozen converter and test the generated worlds with and without World United in an isolated Most Wanted installation.

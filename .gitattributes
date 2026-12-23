@@ -1,0 +1,2 @@
+# Preserve the byte identity of vendored and pinned source snapshots.
+* -text

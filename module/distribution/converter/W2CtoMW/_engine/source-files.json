@@ -1,0 +1,1498 @@
+[
+  {
+    "path": ".gitattributes",
+    "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "878fec3e135af0f0e5eb878676faa1b4eb34f9d5ec443edd383dbfadfb57efa9"
+  },
+  {
+    "path": "BUILD.md",
+    "sha256": "bfc49c6098d80b5d3863ac585547a8416a605d72f1bf685b4d9d4603fcf6b4f8"
+  },
+  {
+    "path": "CHANGELOG-0.1.0-BETA-EN.md",
+    "sha256": "b22ec30840aa248e98b454618c5f94a186162387919b87bffa74e837f8f3b55f"
+  },
+  {
+    "path": "CHANGELOG-0.1.0-BETA-JA.md",
+    "sha256": "a85c685276b9d37ca124b2693c2393b05f57b73371b4c880c2743a20df4a1f1c"
+  },
+  {
+    "path": "CHANGELOG-RC6-EN.md",
+    "sha256": "14d6e1b5d38a5b6189b678bd0aea3850e0d3a87476156597333ee1bd6dc7622a"
+  },
+  {
+    "path": "CHANGELOG-RC6-JA.md",
+    "sha256": "dd42a0a78e06382e13c2be59cb7bcaf934ecf8dee7be5e312c08737188dd32db"
+  },
+  {
+    "path": "README.ja.md",
+    "sha256": "98a4c14c3e553c85f4cde89362608018276af7a1479f35e2077db5abb19493c8"
+  },
+  {
+    "path": "README.md",
+    "sha256": "46649e5530d5f473a56a91cff55ef352789e1168ef081fd6267f1edb32c51e05"
+  },
+  {
+    "path": "THIRD_PARTY_NOTICES.md",
+    "sha256": "cc510c2b7f6419a85d942f5b6f2b458d9de449487e549d020aae29dbdf371a59"
+  },
+  {
+    "path": "compiler/native/Repack.cpp",
+    "sha256": "84d6df490c3c245c883be21e9be9eea085a188d8f9d268fd32dc5eef172d5aa7"
+  },
+  {
+    "path": "compiler/native/Repack.vcxproj",
+    "sha256": "1540a30ebd70fe825930a66d759667a28a09dae0e9be1ac2ab47a4b2624eea0f"
+  },
+  {
+    "path": "compiler/public-vault/Audit.cs",
+    "sha256": "4ae9f3fd6bfd563bbc6ffa4f9ed4c0f0f1459c600de223fd3cd39c65ce62980f"
+  },
+  {
+    "path": "compiler/public-vault/Program.cs",
+    "sha256": "482f4c000cda7283ddcbea56f022acee23ce06bb5f76ca22c05140aab3ded69f"
+  },
+  {
+    "path": "compiler/public-vault/PublicVault.csproj",
+    "sha256": "d6f5cbb17da96b20f120a45ab94631181f46d41cddce24b91b9f5900b4017587"
+  },
+  {
+    "path": "compiler/source-runtime/Build-Hybrid-Carp.py",
+    "sha256": "4e10624af77ef812667ba50fe66e4c7d8ffb9e5e7b3f172422a8a048afb3993b"
+  },
+  {
+    "path": "compiler/source-runtime/Expand-Palmont-Traffic.py",
+    "sha256": "8b800b7008e93cd9a96681f8bab40492d8f54cc58d2bdaab60b4ac56416d7a27"
+  },
+  {
+    "path": "compiler/source-runtime/Rebuild-Traffic-Cost-Grid.py",
+    "sha256": "ddf6e39b8890ddb2eda83c1202400845f072a557f1e75cc9563f39f44ab2b54b"
+  },
+  {
+    "path": "compiler/source-runtime/Stage-Palmont-Grid-Trial.py",
+    "sha256": "8c16014834c35c967f8cf5db429174ac1c3eccd3badb02c524a6988583aad467"
+  },
+  {
+    "path": "compiler/source-runtime/assemble.py",
+    "sha256": "e79c0bc0ffef5b0c1f522492816e8a85c0badd48103e4fcc815460247debfef5"
+  },
+  {
+    "path": "compiler/source-runtime/attributes_compile.py",
+    "sha256": "50f6b59e93b18f3be886a4b1e0ef7a6164d4959bde61e2191157f01e380f2f92"
+  },
+  {
+    "path": "compiler/source-runtime/audit_breaker_sequences.py",
+    "sha256": "957cc58633912b41262ac91b6c196c50c71a3e02b1c0183e14643769274ed4ce"
+  },
+  {
+    "path": "compiler/source-runtime/barriers_compile.py",
+    "sha256": "111387a76af38c39504d705aa2db9120c22b00ce6b35f10f0d5aa1963b3fdd97"
+  },
+  {
+    "path": "compiler/source-runtime/build_carbon_breaker_prototype.py",
+    "sha256": "31462dc310689de4a5bec658c30b1a289b253cc9cc98a0219cffe544b9d2853c"
+  },
+  {
+    "path": "compiler/source-runtime/bundle.py",
+    "sha256": "cca9f442fe8b1bc920113dfeccf43c500aecc5057c04debfbd4a35579cab4118"
+  },
+  {
+    "path": "compiler/source-runtime/calculate_port.py",
+    "sha256": "eaa7578ed65a2b64e84c024ba4794e0e0d8ac407ef6c12d9aee73fd8c439d39e"
+  },
+  {
+    "path": "compiler/source-runtime/cameras_compile.py",
+    "sha256": "aee690a9cb965772d3f52a7202949b29aad6c1d8be01759c0de1b13a25f66dae"
+  },
+  {
+    "path": "compiler/source-runtime/carbon_breaker_dependencies.py",
+    "sha256": "f607ef3b57d9254faf842cd883e590f376c028b13904b73e9b5d0abaaf5127a4"
+  },
+  {
+    "path": "compiler/source-runtime/carbon_camera_plan.py",
+    "sha256": "97af977196efc695333fa8f30be913d6b2e5c865e4371fef139fa7450e832882"
+  },
+  {
+    "path": "compiler/source-runtime/collision_compile.py",
+    "sha256": "707291a6939d3998e7b233f95f890f595dfbab5288e56b73e229925c99349431"
+  },
+  {
+    "path": "compiler/source-runtime/compile_world_united_collision.py",
+    "sha256": "b77c5c90fcfe6542ee3ad15a598adde3b652323f28f03c532e679cbffa07b2ab"
+  },
+  {
+    "path": "compiler/source-runtime/compile_world_united_mesh.py",
+    "sha256": "601bb49a19adea908176baf380030b2afcb2b2a8331432964adeea89de7370fb"
+  },
+  {
+    "path": "compiler/source-runtime/curve_oracle.py",
+    "sha256": "675d60570fca7728f608d7c16f43ddc68dcee40992f1bf846cc5f76c8b63edbb"
+  },
+  {
+    "path": "compiler/source-runtime/editor_metadata.py",
+    "sha256": "5edab2a919da917f8e59222d5e02c76f26ffdcb2c88766252b3f4f5be0c06767"
+  },
+  {
+    "path": "compiler/source-runtime/emitter_source.py",
+    "sha256": "0e71138f1f126502e6d2c5797bca1159639f8fee46379bcc58c848444313df9d"
+  },
+  {
+    "path": "compiler/source-runtime/environment_compile.py",
+    "sha256": "eb21f789c179254a9deb62a58b0863f4fb24664554967ffeeab90a1570ceff6e"
+  },
+  {
+    "path": "compiler/source-runtime/materials_compile.py",
+    "sha256": "17174eb3df5bc5eb29bfe9fa9be79cc986da54673228ceb59d9dec8e6a491b25"
+  },
+  {
+    "path": "compiler/source-runtime/model_gpu.py",
+    "sha256": "52f425825ebe3ac951c8ca484782d05472993dac1f013732cfa09eae8a47b392"
+  },
+  {
+    "path": "compiler/source-runtime/model_metadata.py",
+    "sha256": "0c5eea2f8f64b95ca33585de714675250e373afae182e375f3d08b60b59e8a56"
+  },
+  {
+    "path": "compiler/source-runtime/mw_attribute_hash.py",
+    "sha256": "e7c92ad96e0f661a068ae7dd6520a0bf6df9eb725ef5a48ead4c98fbb1642edf"
+  },
+  {
+    "path": "compiler/source-runtime/mw_prop_fallback.py",
+    "sha256": "eb0153dbddb4b5c09e257e1059ad31c1dcfbce5f912054a804d567bd2f5f2157"
+  },
+  {
+    "path": "compiler/source-runtime/native_camera.py",
+    "sha256": "a3abd1b5dcf05b2a8c6574a9c36ca6adfbf80cf6ebc652b7d5de4db4ad84f072"
+  },
+  {
+    "path": "compiler/source-runtime/native_core.py",
+    "sha256": "4c973882ea48bc9de753e40028da5fa746ece8e867b122c311b36155099f2265"
+  },
+  {
+    "path": "compiler/source-runtime/native_models.py",
+    "sha256": "1448384bc4d824b7c65cd3bdf7a7747ce2588ff58f0722d23930b69fef02bf00"
+  },
+  {
+    "path": "compiler/source-runtime/native_sky.py",
+    "sha256": "89900bb0df4008157fd480527aa22270f83736208c8ff91994603d09802a192e"
+  },
+  {
+    "path": "compiler/source-runtime/native_string_hash.py",
+    "sha256": "326d647ca9f57d552de6faae65118bdbe081700006cdf4e4e903f6a8d1b485cf"
+  },
+  {
+    "path": "compiler/source-runtime/native_textures.py",
+    "sha256": "eb773adf07dabc741257bc711692c4d788d93bfb392fd58b5692ba0a8c07703d"
+  },
+  {
+    "path": "compiler/source-runtime/native_traffic.py",
+    "sha256": "affe7e3665064f10f1a3ec9414b063638c38240b44f0dfd07123bb70913d393e"
+  },
+  {
+    "path": "compiler/source-runtime/native_utilities.py",
+    "sha256": "9c59d487628e771ece586e394c3227ead50d1b960e4ff9c6120880690bb7f43b"
+  },
+  {
+    "path": "compiler/source-runtime/particles_compile.py",
+    "sha256": "92a1963d98b97271bda3e9cb8c5f9dd84988f7c526a759cd4ab3fedabd6f07ae"
+  },
+  {
+    "path": "compiler/source-runtime/prop_compile.py",
+    "sha256": "d97f063c217a47d357e71617c5af1531f4f9069bcf6ce0a2eed77e893400b5ec"
+  },
+  {
+    "path": "compiler/source-runtime/rebind_material_bank.py",
+    "sha256": "a590c1607bbd4c836cbceb9056cee5cfebafc530617926fb36a257b99ca75cb3"
+  },
+  {
+    "path": "compiler/source-runtime/reconvert_tri_city_surfaces.py",
+    "sha256": "ae305fa334d4a65528426c353b30138d69cf3dfee0be3cd5332d0e5e5175af27"
+  },
+  {
+    "path": "compiler/source-runtime/regions_compile.py",
+    "sha256": "aecf9afd59ef04828bcf7f6d99a70084db3e4ddcab62b8d5e7a43deddb1e8ab6"
+  },
+  {
+    "path": "compiler/source-runtime/san_juan_map.py",
+    "sha256": "b3ea945f1e9493546a88694cb9a4e4494ab5c6a038513bfaea042ec1e69ecc90"
+  },
+  {
+    "path": "compiler/source-runtime/scene_systems.py",
+    "sha256": "5afb2438d36fd47e96d4e8080a54d4b0e5d4644b44580106e9fc12525865f1e1"
+  },
+  {
+    "path": "compiler/source-runtime/sequence_plan.py",
+    "sha256": "2c088b1edf5738aa7c19f5b530ccec3e675280e0baec6baa901ccdb8c65c721e"
+  },
+  {
+    "path": "compiler/source-runtime/sequences_compile.py",
+    "sha256": "d9f90b39e971b36fcc66b4bea8ce1d2714d39ac5ac9aafe9fd1e92d20daf1cec"
+  },
+  {
+    "path": "compiler/source-runtime/source_systems.py",
+    "sha256": "8b1952b1b191c4d7cd5370bed2fa584604360350fc7d4d75a9614c7b35f6d8b2"
+  },
+  {
+    "path": "compiler/source-runtime/terrain_compile.py",
+    "sha256": "6d632fd264edffb601f2535df14d016c888059b8db28cfd0ff451f395c024b71"
+  },
+  {
+    "path": "compiler/source-runtime/toll_compile.py",
+    "sha256": "66063842a02b7658dd4996a154322ff372ef7da95d5b28e687cb2202ca287906"
+  },
+  {
+    "path": "compiler/source-runtime/traffic_geometry.py",
+    "sha256": "01928a9540176b2530d3b106879d6b98965ddde2666de608284ac7145f88c285"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_appearance.py",
+    "sha256": "206463f519d0e6244936b845efd7240a46c535832f975c98a804a0e4e657a06f"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_bay.py",
+    "sha256": "f6d7dc6d5c5abf0fe8c44b176c5565cbbed119a4ead350a4c69e31fb6470e994"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_collision.py",
+    "sha256": "eec27f4b168322bbc7568687046965fdaf8e7558933fd3cd91e4e054973b7220"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_connection.py",
+    "sha256": "2492883e62d496953e91306b336af27e75c1a2c48e330062224ff4b7fcaefd3c"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_map.py",
+    "sha256": "863d36d0b22c3f1bc15267a4ad5fe9139b7ee00cf69f4114be51e8ebf0c1db00"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_motion.py",
+    "sha256": "be4042bc647caa901028fc11bb144744a09af9fb7fd559311d8f780d00974cd2"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_roads.py",
+    "sha256": "68f34ba8023cfe89b9625d713f073b01d8c7f753a729bd61dfbe4ac7457c07d7"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_scenery.py",
+    "sha256": "6a74d968e25cefef8fcb825d87e9e596e53bf66552e408cee9e38519933802ab"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_sunset.py",
+    "sha256": "fe959bb815afb431183f9fc27acc3298882f3bb7b341dec5c11e3bc213e553bc"
+  },
+  {
+    "path": "compiler/source-runtime/tri_city_surface_map.py",
+    "sha256": "8d9923ea22bfe8df9b70d5f1b1e7a9f403b79238763ef04d3e5fc6ec1b152f42"
+  },
+  {
+    "path": "compiler/source-runtime/united_weather.py",
+    "sha256": "b5fa0e83e19127aee53b224a39c126c80784afd482d0163dc09a9e3b8e20a027"
+  },
+  {
+    "path": "compiler/source-runtime/world_map_compile.py",
+    "sha256": "164ecc31d07b2ea80669c49762f6222e4f7fc0b70c4be2f7365ad5779b81579b"
+  },
+  {
+    "path": "compiler/source-runtime/world_united_collision.py",
+    "sha256": "ad5ec17f9c5e89ba52623bedeef3308d3ce4b4dd4af32af348ee6b068b627775"
+  },
+  {
+    "path": "compiler/source-runtime/world_united_map.py",
+    "sha256": "7ceec41a379acb95c484e4b077f0c31bc61107163e7c5774b5c0e7a394189b72"
+  },
+  {
+    "path": "compiler/source-runtime/world_united_roads.py",
+    "sha256": "8040c30dee297663694dc850a7b7510f72f9ac8571dc18c739b1da14a9e04bc3"
+  },
+  {
+    "path": "compiler/source-runtime/world_united_scenery.py",
+    "sha256": "7dd86f30bd24202cdd8abc7e9df14c664a93ecf08a08daed49f7c8b354787a65"
+  },
+  {
+    "path": "compiler/source-world/Program.cs",
+    "sha256": "684da80cf8447c0c5aab1d195274c3cdf2bf2f4ab465e326816640c3d8ad226a"
+  },
+  {
+    "path": "compiler/source-world/SourceExport.cs",
+    "sha256": "b0e46f80c6f73b9b2661d3059ea9f3f499a5550eb871d39d6598abcbc6a966ee"
+  },
+  {
+    "path": "compiler/source-world/SourceWorld.csproj",
+    "sha256": "c45d379a951ad88895bd4a25e493ce5c20a784b0b96c8f74efc7e3c17d13b261"
+  },
+  {
+    "path": "compiler/source-world/UndercoverExport.cs",
+    "sha256": "ce80ad900603bc0f8cd84bbf3e914187d602be8eff959e76b499a62908e2725c"
+  },
+  {
+    "path": "compiler/source-world/WorldUnitedExport.cs",
+    "sha256": "90d1106a35e07195011606d185f92a68dfabbd020cd686508492fedd4bb56d0a"
+  },
+  {
+    "path": "compiler/source-world/master.py",
+    "sha256": "5bb12033cd8780f7604990796bf0b9edb35846d6bff4b5e10d44401f742f73c4"
+  },
+  {
+    "path": "compiler/source-world/source_ir.py",
+    "sha256": "666375b41402860fb4d912fcd7bc636180cb961eec6e66a77ea7e4a1aca364e0"
+  },
+  {
+    "path": "compiler/source-world/uc_inventory.py",
+    "sha256": "2e43602941a5b6e72fa2b38f83e1b83d5aba290a6030662b4c820c125bdcb535"
+  },
+  {
+    "path": "compiler/source-world/vendor/Common/Common.csproj",
+    "sha256": "ded9c620360cec1824d979862a2acc0cd6c8817f290c0d984bedf0cd14c616c6"
+  },
+  {
+    "path": "compiler/source-world/vendor/CompLib/CompLib.csproj",
+    "sha256": "74b3452d0830f2cb78807be127c745ad9cbbde57b8b2a771ef63321c0b8bc406"
+  },
+  {
+    "path": "compiler/target-mw/Launcher.cs",
+    "sha256": "3298150dc7f7f74f419ed1f972c18edb3a78a688b8fe1173b6f40ae6954f346e"
+  },
+  {
+    "path": "compiler/target-mw/Program.cs",
+    "sha256": "81951641927fdf566e0cdf9d582c806b3f1724442caad8de0d3e15ded2bbbdce"
+  },
+  {
+    "path": "compiler/target-mw/TargetMW.csproj",
+    "sha256": "4d41292f6a5f03804183d4147eda14f70664370daf94c1a064f20d6fcbd5b30f"
+  },
+  {
+    "path": "integration/MWRaceBarrierPolicy.h",
+    "sha256": "0b7d69c62be2ee65519035d299170fcd6c942da830afe640135089758e41c9ce"
+  },
+  {
+    "path": "public-converter/CREDITS.md",
+    "sha256": "ee29c6980c39ea063296b920739185d35334e8716c022520c74f568bb931a71b"
+  },
+  {
+    "path": "public-converter/QUICKSTART-EN.md",
+    "sha256": "6a6b572d53c5c444e5ba0980c1ecffd8bc8ec9285920b8610558db1003199b80"
+  },
+  {
+    "path": "public-converter/QUICKSTART-JA.md",
+    "sha256": "6a6b572d53c5c444e5ba0980c1ecffd8bc8ec9285920b8610558db1003199b80"
+  },
+  {
+    "path": "public-converter/assets/radio-selected.svg",
+    "sha256": "497dfb914c71ae8f0fa3eee65303f87e53c2ec44a17e2efe00e0a6f61b41c928"
+  },
+  {
+    "path": "public-converter/assets/radio-unselected.svg",
+    "sha256": "5bbb626b381d534edc468dc566e2c906cafff6e199f678af25770f36ec734e7a"
+  },
+  {
+    "path": "public-converter/build_world.py",
+    "sha256": "cb2ee59008eb45f75e141e906b77a10d6a4bc694491f82b813fcc0cf152a9a81"
+  },
+  {
+    "path": "public-converter/carbon_sequences.py",
+    "sha256": "73dc30a76ead7e6a7e37976ff28e908941c48c79d4e611ae0dd7fab0e0390311"
+  },
+  {
+    "path": "public-converter/catalog.json",
+    "sha256": "4c8e5bff902be735996221305c45423b6e0e6e6c7f04b7094c9cc079d7cbb507"
+  },
+  {
+    "path": "public-converter/component_install.py",
+    "sha256": "088e610407ef49507aeb41514ebacc0c30f6aeb1a47052cc171eb775a13b7e37"
+  },
+  {
+    "path": "public-converter/convert.py",
+    "sha256": "3a6b3a33db7433ca0e6ee256ab4987b7bd09d0264ac0bc25900fc2d9c155935b"
+  },
+  {
+    "path": "public-converter/converter_locale.py",
+    "sha256": "f8fbc5aca91fc6529133f035415524b46e4ec564e3fa2ab4fa851d14b377a8bc"
+  },
+  {
+    "path": "public-converter/desktop.py",
+    "sha256": "8f316b01b1f428cceed70fee7bc85ce7377adb0c7aab5379e988ae4669adae79"
+  },
+  {
+    "path": "public-converter/install.py",
+    "sha256": "ae7259e5db690f76d05c779baca5925b9dbaa8f62f582701fb07e5b5da28f369"
+  },
+  {
+    "path": "public-converter/native_vault_recipe.py",
+    "sha256": "689793cc276969a012ae8e552b85dff496d4e964d325e732a12ce210cc813ff7"
+  },
+  {
+    "path": "public-converter/package_layout.py",
+    "sha256": "e606ecc554c582a2a89483308d956d661f06c6c7db0a5db11fb0bf0119e0fc23"
+  },
+  {
+    "path": "public-converter/palmont_districts.py",
+    "sha256": "0c036854109a89ddac043a400cdf7dd2506f3f22b5a29c40c3d2bc2bdfb5b223"
+  },
+  {
+    "path": "public-converter/patch_rc4_to_rc5.py",
+    "sha256": "67133030b7b228accaf4cba80bbbd034b0c22a27ee04af08fdbc80f49338c2e1"
+  },
+  {
+    "path": "public-converter/preflight.py",
+    "sha256": "141ff55a9cf93043c69e51ec134962a35616cbdfaef510efc214b549b2eb1c96"
+  },
+  {
+    "path": "public-converter/presets/SunSet/Config.yml",
+    "sha256": "c719a13d1837e853edae6cfbbcc549f5ca26babd1bc3af2a5039f4d88627ebb3"
+  },
+  {
+    "path": "public-converter/public_city_coverage.py",
+    "sha256": "3318823e1655b19e9a7f9e5e6e57e5b794e802cb589e069e27ac545fa6b0d52b"
+  },
+  {
+    "path": "public-converter/public_night_materials.py",
+    "sha256": "42108dca7f1b12ecddc1d75ab85920f7d730f76840d2c05d0031d1a62f5f6db3"
+  },
+  {
+    "path": "public-converter/public_world_effects.py",
+    "sha256": "b2d9fc57d47a09573e363f48b9d0538df5cbf9af5a7329bc08300de4221700d9"
+  },
+  {
+    "path": "public-converter/pursuit.py",
+    "sha256": "cf20a6cc21caad47b74987968fcca62165050b4ede0582648f35e96f2bdd7623"
+  },
+  {
+    "path": "public-converter/pursuit_exports.py",
+    "sha256": "cd1c365e1ab19171bba406cb9f38fe8c3b342f1469e083078f478ed0066466aa"
+  },
+  {
+    "path": "public-converter/rc7-source-profiles.json",
+    "sha256": "0a4c831bd90a988ad2be4ffa1724cb96bdb6b3ce6f580e35db99f8ba9500fa74"
+  },
+  {
+    "path": "public-converter/rc7-surface-names.json",
+    "sha256": "1d2815384b52c79e7347501cad9017cc4cbfa4962a2ec22743ce9a6fa922a30a"
+  },
+  {
+    "path": "public-converter/rc7_atmosphere.py",
+    "sha256": "d1d8ee0beafec75996dee0325e1d61e1dc8fe73eae377d552bd559a445755b20"
+  },
+  {
+    "path": "public-converter/rc7_bridge_map.py",
+    "sha256": "4ac9a9a1e2b5da14831b99dc4b582736acfc3aa527a36513bded94390c992ccd"
+  },
+  {
+    "path": "public-converter/rc7_bridge_scenery.py",
+    "sha256": "84fb964d93c6c975273601fdeca2206731f23acd65c867f5334a9c104cdb7181"
+  },
+  {
+    "path": "public-converter/rc7_carbon_pack.py",
+    "sha256": "a9bcb238548d0a6251038e095b65e11ec6b30fd6eb9ead5673403bef22ac97c5"
+  },
+  {
+    "path": "public-converter/rc7_carbon_sequence_pack.py",
+    "sha256": "e0613b8391dbb3127519c3bf7283b6a918b0dac51d2dcc6aacfe9fb1bbc159a1"
+  },
+  {
+    "path": "public-converter/rc7_carbon_textures.py",
+    "sha256": "e7b2e8f4b7d5c276da718abe3a1f6d317ae231444d0e7a58fe5d191b4a66dc25"
+  },
+  {
+    "path": "public-converter/rc7_coastal_lod.py",
+    "sha256": "7170a231e84139ea49823d7c263625b9066686c47be3c22b3565a96a32fdee54"
+  },
+  {
+    "path": "public-converter/rc7_collision_layout.py",
+    "sha256": "b72375fbe2779cf6c1a1538861547780aa66f05eda8640872d4c64d215d570f1"
+  },
+  {
+    "path": "public-converter/rc7_connector_scenery.py",
+    "sha256": "906ffe6d155c24f4e8240c002e034ceb98d50f600483f89ef55a4cc7d1233f82"
+  },
+  {
+    "path": "public-converter/rc7_current.py",
+    "sha256": "b04297a6c8c12459fb8bb642e19f9e70033869e68b2cda6f5c83bf6f2865d820"
+  },
+  {
+    "path": "public-converter/rc7_layout.py",
+    "sha256": "7fe16b7956967b3813c73cec5b613f838c467fae01482de96173b3c7475aa598"
+  },
+  {
+    "path": "public-converter/rc7_native_world.py",
+    "sha256": "9cb78fc3e88dca93c8289690c26e2b1a2f0e2b2b507e07f6fdf97e7cf26120be"
+  },
+  {
+    "path": "public-converter/rc7_ocean.py",
+    "sha256": "6376e3f359658bcf8094eab6a11bee7569bfe05ca99777c8cfb9edf17580ce1c"
+  },
+  {
+    "path": "public-converter/rc7_originals.py",
+    "sha256": "ac33f542553975524ec306d0207ed4f61cd14c9c3d97d7664015a8f7c458ca10"
+  },
+  {
+    "path": "public-converter/rc7_resource_pack.py",
+    "sha256": "26dd33d9f281968d91e7cef716b351e952b77a5c2764f0f6a3ef1070bab40191"
+  },
+  {
+    "path": "public-converter/rc7_route_repairs.py",
+    "sha256": "fdf0862847b221b9d41d18c996d160f57e6ad0ac5087b9c28a3fec698213226b"
+  },
+  {
+    "path": "public-converter/rc7_san_juan_scenery.py",
+    "sha256": "368133926d54de3f37cd1189214ae70724a096e138d65a2e2182e6a93affb521"
+  },
+  {
+    "path": "public-converter/rc7_saved_scenery.py",
+    "sha256": "2a905bc8fc8b10b0842a672f5202260210a32daf21edbe453068fba0af18fcd8"
+  },
+  {
+    "path": "public-converter/rc7_undercover_pack.py",
+    "sha256": "dd29f051f918f38565516f49491d9a6120844f7396ac927b76167471c203b09a"
+  },
+  {
+    "path": "public-converter/rc7_united.py",
+    "sha256": "69395b4b8586defa96055854db2b9ddfcbcc8cf4ce5c286424d3477c6fb13ee9"
+  },
+  {
+    "path": "public-converter/rc7_viaduct.py",
+    "sha256": "34032ef724766d241523971151dbe5769885e607366f600272673f36d50252f2"
+  },
+  {
+    "path": "public-converter/rebind_component_world.py",
+    "sha256": "8987eb9b2d144d3587558269eaea301fac3dfbe66d6afabfd73c2637d05c29f4"
+  },
+  {
+    "path": "public-converter/rollback_app.py",
+    "sha256": "3c138a9d5f4a3912e6325db3bb6b97b0318dbcfc483534d23e04f2cbc64ac135"
+  },
+  {
+    "path": "public-converter/rules.json",
+    "sha256": "da93a9bf6f2a478bcdf5507396dbd4c30d87dd91ece75d7b6ca3075789456ffd"
+  },
+  {
+    "path": "public-converter/translations.json",
+    "sha256": "505943d3d74bc9f703663195d7a9405a0076d8b03981ea16311cefaffa66fd4a"
+  },
+  {
+    "path": "runtime/CORE/Budget.h",
+    "sha256": "a4d09dd5e6969f6c2b277e83e5f522516ad10c39fad560452c57aa142f23c913"
+  },
+  {
+    "path": "runtime/CORE/D3DTextureTransfer.h",
+    "sha256": "6e8c688bfe69c3e20214b7bd6cea02b744eb8b2ee55f0107fc2d4f50dfb90340"
+  },
+  {
+    "path": "runtime/CORE/ProcessTermination.h",
+    "sha256": "a6dd2284466443d3082db715aea70f6d380178408a636bb7ac408b802f00734f"
+  },
+  {
+    "path": "runtime/CORE/TextureTransfer.h",
+    "sha256": "70664dd3cf7b06d49943d95387588f293dfc6838024307b94db6703777c1971d"
+  },
+  {
+    "path": "runtime/FORMAT/BoundedDisk.h",
+    "sha256": "4459a7e4255d67061cde8ee9b560d5648f6bf59c4380b5ce611b76c6b20bfec9"
+  },
+  {
+    "path": "runtime/FORMAT/CollisionAddon.h",
+    "sha256": "f14df744ef9804502a4d9e80cf563ea06ccc9390e0ac74b9a0b3d15d6069ab95"
+  },
+  {
+    "path": "runtime/FORMAT/GeometryAddon.h",
+    "sha256": "673fcc10eace0ed17e5cbc70bb302253893a969553df2321af99633ad00b1b23"
+  },
+  {
+    "path": "runtime/FORMAT/PackStore.h",
+    "sha256": "a583d3a1324147a3c08cad1ad674992749b4e62bec2bc6b386ab051c539af4c5"
+  },
+  {
+    "path": "runtime/FORMAT/RoadEnvironment.h",
+    "sha256": "4e3c6785e0468c6ab1f00ed036b4237a007b3dfdf776873f2a21c4776a8ac9d5"
+  },
+  {
+    "path": "runtime/FORMAT/geometry_page.h",
+    "sha256": "d91f24f3083f088fcea5430e56068f3ff3c30535e2b5e83d0fd29b9db3072296"
+  },
+  {
+    "path": "runtime/FORMAT/paged_assets.h",
+    "sha256": "4c665812522b319efd0b68efd5e946233ae1d0084331dd81561ddd31a9e9c788"
+  },
+  {
+    "path": "runtime/game-mw13/W2CMWv2.vcxproj",
+    "sha256": "0452ca9f0dc9432f96c13340f60366c222a05918e0b5ab7cee8ee9b138d750e7"
+  },
+  {
+    "path": "runtime/game-mw13/integration/MWBarrierSpatialIndex.h",
+    "sha256": "3175d61996a0a0799679b1a983c4d60afc3ba1bb518f73dcdd41bda384986e68"
+  },
+  {
+    "path": "runtime/game-mw13/integration/MWCheckpointRuntime.h",
+    "sha256": "cd0b4ba6ebc4da6bd8d82ec14ef7b3409b029db5c32d41e604ad2ef32d3bb53a"
+  },
+  {
+    "path": "runtime/game-mw13/integration/MWCheckpointRuntimeApi.h",
+    "sha256": "913b86e98ef8ba2c2575c03d76cfa1bcf7fe491343472938e3d64239d4c15ebc"
+  },
+  {
+    "path": "runtime/game-mw13/integration/MWEventGeometryApi.h",
+    "sha256": "57401dc7d1cb7fcb89be08c927c195f768d6c733905e637716750c03d9fb2508"
+  },
+  {
+    "path": "runtime/game-mw13/integration/MWEventSceneApi.h",
+    "sha256": "b83c9c8f3d96ab54c6b9c06f446e39f5af96511cb90ec9e144786d4cb06c63cd"
+  },
+  {
+    "path": "runtime/game-mw13/integration/MWNativeSpeechPolicy.h",
+    "sha256": "547d62d4aa6c7bf9bb987af169a386b67a9990325c8624ac8b731eaa4858eb14"
+  },
+  {
+    "path": "runtime/game-mw13/integration/MWNeoObstacles.h",
+    "sha256": "bf6c123fd4ec19e2978069b7194895395e586d2c9752ff34c115f308f89d4c03"
+  },
+  {
+    "path": "runtime/game-mw13/integration/World2MWPortableHost.h",
+    "sha256": "b6bfaa9a709e45a0323338211deaf82d578f53791fcaae7fca4060ce343ef1aa"
+  },
+  {
+    "path": "runtime/game-mw13/integration/WorldLoadPlanV1.h",
+    "sha256": "6d8d7408519e9a13a750b7b3bbe5789457f9f2c10b2a05468ec3cd697c136feb"
+  },
+  {
+    "path": "runtime/game-mw13/ported/AuthoredPropsAddon.h",
+    "sha256": "1d1a4b512479426313320313b0eadc41fc57f9b175194809002dbf5d0b4a45aa"
+  },
+  {
+    "path": "runtime/game-mw13/ported/BufferedDebugLog.h",
+    "sha256": "91b3a17e5ddabc53cf83a5d5723a65c50f370a6ef092da356e823022c3cd6206"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CandidateIndexBounds.h",
+    "sha256": "79fb9f7008ffb5fffb704fabf5ef7f0f8a2f87863f79b4f13979e06d9948f8b5"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CarbonBreakerBackground.h",
+    "sha256": "ef64bacc006e7f4b768c48f5a7909f27189b0676cb0629c9b19f7df81b42ec96"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CarbonBreakerMoments.h",
+    "sha256": "c453e6511f31fddeb863830accc9784bac676eccfc3feb23f08262aff8624e16"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CarbonBreakerPoliceTest.h",
+    "sha256": "d1f66b9a11707486cd8890f906090ddbbcda19e9d13fd648514b313334f579f6"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CarbonBreakerPrototype.h",
+    "sha256": "13f480e7ca525a34ee6c0e1ea61acd0ecf5b1152e20eca47a3e224441d3cc2e3"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CarbonBreakerRoute.h",
+    "sha256": "76bf212699212a500d0d73c169851017aa17097da1b6f7fd4fa4dda64792b9b4"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CheckpointCode.h",
+    "sha256": "ae4fdf67725692eed49c6ee1e46fc35c37c3dd154713b1a3f295a6cd2e45b343"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CheckpointExtension.h",
+    "sha256": "c47e0f9a2e351ddf0c2d9290161d6e7328744461f43271323e89730b0e287d00"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CityFixtureProfiles.h",
+    "sha256": "5655fb4b19a91592ea304e4d02c67c0873f265e5ef77992ac12ab3b3d0b68578"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CollisionBridge.h",
+    "sha256": "887f041ac12e62f84bac09c57b8c21138077f4acad25d354f5a893c444b60d5b"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CollisionWorld.h",
+    "sha256": "f5b949067bb99d0790338cd45edf30cbc7e4eb75d5f8d80bb847192ecdff7704"
+  },
+  {
+    "path": "runtime/game-mw13/ported/CommitTrace.h",
+    "sha256": "e030f2930dab1f66acc5751b6fe3fa5b09fc46c2012f077344715e1d3f9b7ea8"
+  },
+  {
+    "path": "runtime/game-mw13/ported/DeviceLifecycle.h",
+    "sha256": "02e182352d5821faad790f3d0b04a61dae041d00e62c566ef60debbe596c09a1"
+  },
+  {
+    "path": "runtime/game-mw13/ported/Environment.h",
+    "sha256": "c782bf9a525ae975e4c285b7c3ffb6159dcc2798071a640c19588a4e3601a133"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EnvironmentBatch.h",
+    "sha256": "b00f2f136d8dea3bc62a9b0354d8bd9f724a77c95d05ddc12e0044087ce7d54e"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EnvironmentDynamics.h",
+    "sha256": "b829d72bdf0645f2512aecad37f6abce68ae4714bbf3200c56c7568f181ef9ca"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EnvironmentParticles.h",
+    "sha256": "98b71c8885371e5bb387e96a4d4b44c566fb5d2172542d7e253b3a3b32696359"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EnvironmentRoadBridge.h",
+    "sha256": "15c00030a0215ff3e4a392206b1f65cca93e118c83c860801ac1d85b09acc50b"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EnvironmentShaders.hlsl",
+    "sha256": "6b186e446ba1fabaf8f34323e538ae97d1f5291f11ec5aed9edc6639a30fa887"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EnvironmentShadow.h",
+    "sha256": "2bf2bdaf504e5bd2053e8e6a3bfc41912423334fdb3f76327aa112ff8b57890d"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EnvironmentSubmitState.h",
+    "sha256": "c8bf11cdd16d7eea7e3d10354fff681e42fa3e73c298ad82a32d96307e847825"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EnvironmentWindowLayers.h",
+    "sha256": "026e8be02c084530172646f2d4b86ec053a037aef1119465489b9c691b8b059c"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EventBridge.h",
+    "sha256": "f50542a952022b6492429b88599f7bd26ebda4d49b3d73602fa9ea0da0a7190d"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EventGeometryService.h",
+    "sha256": "f6cf407f7dafe7ca0afd2add802ac5168e2ff18ac4426519103062fb19ea4177"
+  },
+  {
+    "path": "runtime/game-mw13/ported/EventSceneBridge.h",
+    "sha256": "6bd1a5f8a02839b0beb19216c0bcd943d380590f248c250531d1fbc28c052d8f"
+  },
+  {
+    "path": "runtime/game-mw13/ported/HeliClearance.h",
+    "sha256": "8c85db5634661509ce1c4937508a77d6845b03120114fa774614ab28e4507b9d"
+  },
+  {
+    "path": "runtime/game-mw13/ported/HeliClearancePolicy.h",
+    "sha256": "80d7f60f40773d1b0d062dd12738587741b3c7f0896dd7ff19647eef9fad5646"
+  },
+  {
+    "path": "runtime/game-mw13/ported/InitialWorldBindings.h",
+    "sha256": "20beeadec63cf6b0b94d83dfee2740f4df0e4cdbf7a3b5548728f48abb13dc4e"
+  },
+  {
+    "path": "runtime/game-mw13/ported/InitialWorldGate.h",
+    "sha256": "8a1aeba453881fa9ff5a764164bc16666aeeeb4e18ae80ba153a1674514de8a4"
+  },
+  {
+    "path": "runtime/game-mw13/ported/LBRendererStatusV1.h",
+    "sha256": "7aa66237b68dd387a6632e377fd7f8984b239d64028a94ca22910a7b30e2b0f8"
+  },
+  {
+    "path": "runtime/game-mw13/ported/LowKerbPolicy.h",
+    "sha256": "7dd068b38cca528e5ef90dfc99cff2b60770925c098b6a84309257f742e30920"
+  },
+  {
+    "path": "runtime/game-mw13/ported/MeshDrawLists.h",
+    "sha256": "de619f61d897ef83558e5fdbd77c08894c750961ae86b459110511e29b6b2ded"
+  },
+  {
+    "path": "runtime/game-mw13/ported/MwPropShaderAudit.h",
+    "sha256": "a4da53eef2033ede2c0d0beeb79055d6d7fa7e9c575c36b481fdf15d7ad7e6a2"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NativeIOTrace.h",
+    "sha256": "8fe229fc382083afee46a563189e722e06650f1cff8ed421ac30b91d7e08dd15"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NativeLoader.cpp",
+    "sha256": "8ba2afbb1f034fa2d9f12ce44ee66bad8f7989dea1b19930ca35e16a7fbafe78"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NativeMaterialGuard.h",
+    "sha256": "45c3cdd3d0a8ce1fbedee95209757dcc07287904f7d2bd8ba0fcfda6770f6d71"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NativeProps.h",
+    "sha256": "14a916c28346fec42153ebc1e1ba68bde353de3f3e4638f9a3aa4277450e5997"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NativeSceneGate.h",
+    "sha256": "568522d656407541da7cf0bfc68c6a57a8015a80c5b14b71e226e76ea3e3bd86"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NativeScenePass.h",
+    "sha256": "99d0b2ec126f2adb55e6a4bcd9fd71dc599d510ba2d48eec921595c902c429d6"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoArcPreference.h",
+    "sha256": "ea6b12063e057b034053b0c2ba0a83faab4b472bd355affd0944d8fb801b19b2"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoBody.h",
+    "sha256": "a68c6b3c5fc4789655a6b5f900cacf7c50bc275f45f0e606a351e69034881769"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoCorridorPolicy.h",
+    "sha256": "e4fb56eae380ff34b63f7c8d0ee3c889c40f0d73889de6985541fdbbe7a369d6"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoCorridorRelax.h",
+    "sha256": "ff2a6a8b840059fe169bdaa4f7a801e0535e296cadb1b318f6ce7f0ae895eaad"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoFallenPropBounds.h",
+    "sha256": "a93bd5e109d6d6150bb31882a74438ec57ccee5932b92d664adcb35e7d0de0f4"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoGateExit.h",
+    "sha256": "5d047d2a74491099e15236ab63720138fe76d784f05c7a54ef203c79807d0838"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoGroundTrajectory.h",
+    "sha256": "e34fdac079514614735ba56e51fac7fd3a2c6a50f7eaac3f3baf4b0fe3734414"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoLinePlanner.h",
+    "sha256": "d80dc8fb7976bb6453fea7561828491ab0cd4696798732067f877eeaa1b91ec0"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoLocalCompletion.h",
+    "sha256": "44037c89ddf9b318730c83c833e7a7a09595746c598c159a0c3c4b5fe5acdb22"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoManeuverPlanner.h",
+    "sha256": "d143f5e9f8415bb64aa088e2b1a74e5fff4bd350acd8d985c61901e0d51a60ef"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoPendingGate.h",
+    "sha256": "9e2f43ae335b59495aa4ed6759ad52353848e4043ab945495a5d7c87a7db426e"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoPropObstacles.h",
+    "sha256": "52a5e6528ba5530ae8793120cc0cf1384fabbf263c54cd6d5b3b2c6d905435b0"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoProvider.h",
+    "sha256": "a999e41683876a7b80db80fc7e8d4710647e13b8e120a7f9a7f11b0f3c30bbb3"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoRespawn.h",
+    "sha256": "63980c030dce7bba116d54288884b37920142840b346da9a54a9b2fe1892c629"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoRespawnGeometry.h",
+    "sha256": "818437718a8f5121f2647b9936c7374bfeabb8d27af8d73d1d8333421b03d42a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoRoadSupport.h",
+    "sha256": "4963b75f28f12bcb08c73968c7076069c02a201b5fd7e0a7610a11fbead4920e"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoRouteProjection.h",
+    "sha256": "75bf868263d6cb8d7b876774bc4630ce197adbd974035335d23e8649b438f906"
+  },
+  {
+    "path": "runtime/game-mw13/ported/NeoSettings.h",
+    "sha256": "e3ed1afcb2b17276c2b5a759da0c2980509c7ad65806ac6be88dcb1c1885bf9b"
+  },
+  {
+    "path": "runtime/game-mw13/ported/OverlapOwnership.h",
+    "sha256": "642b0a448fd50fbaabde4037b256881f9b6a0e4d9d286ae23b087a6479f93ff0"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PackFormat.h",
+    "sha256": "dcb8456195974d5528fdbe7c59071178f948bdad39006539bc2909e98af2b995"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PageDrawPreparation.h",
+    "sha256": "0886d1e01bd080d263d6fadf8ffa187af0749f88d12f0a5b3d5e93283df023b2"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PagedInitialization.h",
+    "sha256": "4bb18f767611ada1cce42d84ba5d1e999c78efea71bc0528cdcaf905bf23f904"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PagedRender.h",
+    "sha256": "ce965fb16c7ebcb10c6f0367ac105e237cf48c1c372d298e818c004d57fafd0a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PagedStreaming.h",
+    "sha256": "dc231c255c3d37d3e368b6c28b5d91fb8d89b4cc1d7c83c780c8dc0460498a6c"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PagedTypes.h",
+    "sha256": "e8c3123cab6dadf05e9f2390a021ccf784f13b33438a7274bae7c8f3bb893288"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PalmontFacilities.h",
+    "sha256": "e432df716359f0fae6e5a1b1afbd23d593ccfa30c366f5b8143354fd9c2fec9b"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PalmontFacilityData.h",
+    "sha256": "fb5224dfd178f3498d85966d86f490047b3de6d9e0dbef400e9e4b3f702c3267"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PalmontRegions.h",
+    "sha256": "3d03df83d8a82cdfe7e93f21a39382b378f81cf678cd2830fca4598f4b91b94e"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PalmontRoadPolicy.h",
+    "sha256": "3c3ee046139bcde86000359a36f7c0086a24747f2889b214266804d4129cb14a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PinnedGeneration.h",
+    "sha256": "f61932c50ef742a530524d029e506d3307f9106d610126d62c54750f2d251df1"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PlanarReflection.h",
+    "sha256": "39f77fdba11c1b48c8441d46193b2a0ffc63702496933a8afff4529d6bab0b3b"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PreviousBarrierAppearance.h",
+    "sha256": "b17039c8974e8140fda706c420276fcfe247f32e35bca12180897b78016b3ded"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PublicDistrictLocalization.h",
+    "sha256": "291dccb52e10b6452c9ec253aa7568a9fb8de41ff01b8d8b595fe0abed481a7b"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PublicFacilityMap.h",
+    "sha256": "dd5229673858656c4f446d99c39dbc3d7472d74e1d3e3438487a71b88c1f16f5"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PublicLightingPolicy.h",
+    "sha256": "fdcad5542dbdd859af10f0cab948200a6e7dc0c3eef946819cd6054af4cee313"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PublicMapSites.h",
+    "sha256": "223853f303a299a6ad50c134cbe82842911ae9c76ffe580db6ebfd5974cc4eb6"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PublicPalmontDistricts.h",
+    "sha256": "751e1d1cad6c13c765ae52d1f58f6576eacfbdfb187d0e79d83113e8972b5a97"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PublicTunnelCeilingLights.h",
+    "sha256": "8d7f90cd5f8279a16e16fabdbb9f257c52cf09076471459b0394c106fb8a1eb0"
+  },
+  {
+    "path": "runtime/game-mw13/ported/PublicTunnelHeadlights.h",
+    "sha256": "a6f4d29f98021a207223cae66ac85b25577184db1916af4c478bb6132438bd98"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RaceBarriers.h",
+    "sha256": "9878b4903bdca2ebc24e5d2eee2ae07e2e7f2d552d7b4530651065beb9591aab"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RaceGrid.h",
+    "sha256": "55fe834be88744361ed6dde9fb6a88f056277a250540dd754f23a757131025f9"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RaceOpponents.h",
+    "sha256": "2142dcdb7dd8bd7be32e4e5ecaf8414cf5ec43b9405463d0ac2a055c1467b37c"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RaceTraffic.h",
+    "sha256": "bb3a3ec6d5d9a34950a8cb1668d7abee257eed03ee0f64dc1aef5e6c913d1bfe"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RenderBounds.h",
+    "sha256": "a617f422b1e7b47d99380fe8010de4f3957b6c9a3ddf3d66d574a4caa124617d"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RenderFrustum.h",
+    "sha256": "ca0a178630781384259aa9aa0418a9087861a4921f1371e8738c6c02a2df2ace"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RenderLightBounds.h",
+    "sha256": "711e6b4b3b5fa54bc56d667754eb0772d6589242aa8c6fc19600ff93784716d1"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RenderStateAudit.h",
+    "sha256": "d4af7b1089b7a7cb1d0bb99bda1519520e3a32241d4aa49cdeec9eb7757c4c82"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RenderTiming.h",
+    "sha256": "80823fcb2299fd82bf4d913c4ff7ad6828b66a73cf461f8a172cb11f8dc00fd0"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RenderTransformState.h",
+    "sha256": "614f8003bc7dd55f8b941960f633152ff3ac7f479df5a93633a486e4d1cca058"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RenderWork.h",
+    "sha256": "9cca360dca04f9f3fc27e430ee1c7342d293aa4c2701672873be63aeaa64ae4f"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RockportBackdrop.h",
+    "sha256": "2f063e2382be30586126d5f0cc5c9187c82f4c0b4dcb8e453e98aacd6c5c6528"
+  },
+  {
+    "path": "runtime/game-mw13/ported/RouteSectionCode.h",
+    "sha256": "efa8846af0849beb5ba56a83dde91e3d19ac7deeddb31b06171cc81e9fab8201"
+  },
+  {
+    "path": "runtime/game-mw13/ported/ShadowCoordinates.h",
+    "sha256": "a052f6ebc3f97a54708806d0aeb10c78d820080e715382f19d81196e9d0406ec"
+  },
+  {
+    "path": "runtime/game-mw13/ported/ShadowIndexBatches.h",
+    "sha256": "f3adbddfeb9eff1139b3b16806f9f8111ffcee657bd8539e7f29d4d5c0731239"
+  },
+  {
+    "path": "runtime/game-mw13/ported/ShortcutAssist.h",
+    "sha256": "7603d4288292805788ce03790dd3cabf350fd7529e2ad63229d88763177dbd72"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceBarriers.h",
+    "sha256": "699c7432ac6ef7bf3a6d80c97cde2b57a248dc7ff2a10f265cdb1c1c7759e0ef"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceDeployment.h",
+    "sha256": "35fac8a64e30dab64216728019537e198fadc65479b890267e584f8ae4fd2e79"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceEnvironment.h",
+    "sha256": "35d55f75075efa11ad4cc80d126306b4f4228a02bf2c838c4ea5a6543a2d6d6c"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceGlobalContext.h",
+    "sha256": "421047371845778328b1203c219b2c6ca4c1332cbdd87355734b42fa29cf73fd"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceInput.h",
+    "sha256": "9cfa1053b352e7ae4a28bdc261ac6b9dbc58243964bab2fe5f9fccf68c51ec61"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceLegacyDiscovery.h",
+    "sha256": "dac29df6fa0ae4567dd5e40dc123b0ed8601032186d13ede394be142c6c58f7d"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceMotions.h",
+    "sha256": "763c285cab9f7c612a7c055b37d71d13ecc5339800cc81d1de99749cedc5bded"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceMwPropFallback.h",
+    "sha256": "6c3e23ab053b80420ed711f4ccbb508cb60b6a6b6dca3af3bfb3692d56c969ae"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceMwTolls.h",
+    "sha256": "9a6fe6b6076e76d0cffbec7d4b6736a8dd8567a8df26f6a7e8f1c81dd2ecc553"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceNativeResources.h",
+    "sha256": "36c64c83c68e7bc34831ae9a37f95075755a5ce97a4a6a1ec65f66fdbfaa006b"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourcePinnedGeneration.h",
+    "sha256": "be1f04655add6ea0dd0e254e4cf79818938612d5b8b8241a80b9622929c6a1a6"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceProps.h",
+    "sha256": "772dd24392d30b8c324d1e463b3812b93d6b07cf2633e9a8fff8cbcccf646c3b"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourcePublicDeployment.h",
+    "sha256": "3ccb65e86198e9ca220a0c2b7a822e7d25bcc63fcaf1d63c5012c0a0387b5b78"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourcePublicPursuitVault.h",
+    "sha256": "075b262c29a134c3dc9c2ba8616eda8e6cbbe5db0e822b44f7949eb6199f1286"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceRegions.h",
+    "sha256": "4372433306987b2f1ef725242223325d895c47b1fa6516e4e1e78047207de0da"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SourceSequences.h",
+    "sha256": "736ac874a9141da0d9fe409a7d01dc2a79c8be27c572fa6547cb3bcdcb8b9d64"
+  },
+  {
+    "path": "runtime/game-mw13/ported/StreamingUploads.h",
+    "sha256": "12c77ad097051bf8df21ac86f790559710129e1994f8e1245c607f377b9746b1"
+  },
+  {
+    "path": "runtime/game-mw13/ported/StreamingWork.h",
+    "sha256": "645141458d875a872293d86f5fdeb23d32451d3c70f39688f49f6d4eecaf42a9"
+  },
+  {
+    "path": "runtime/game-mw13/ported/SunSetPassCoherence.h",
+    "sha256": "4c5709289b17cbacc0975e611d020aa9452fdee87a0fa8a14af5e875af7d3093"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TerrainBindings.h",
+    "sha256": "db70516572bf412467f57ea926767a2924d659c9660e91697b55a17562c25692"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TerrainOcclusion.h",
+    "sha256": "96294b59ce3594a4f31f3d5f64f113fd1a5c4a294ce6dec5c295d895576e5000"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TerrainPassCapture.h",
+    "sha256": "eb1e70c92ad96a1176577423cf43397bfa6fdbdfa67e4f989414957161bcffb5"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TerrainPassPrep.h",
+    "sha256": "e5a20c7a71482c1e3aef6b54598bac3edbe6359ad89576fb942bed37732d590a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TerrainVisibility.h",
+    "sha256": "40bb5da20cbd76763372db6453c2d12e196724b6fcf194c5c6d8ef1f8e2b9bb0"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TextureStreaming.h",
+    "sha256": "542e37ddeaf0a039b6a82a023dce6865642b3949bb75c17238a6c1499cf67b4a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TriCityAppearance.h",
+    "sha256": "675dd2d1e34abdba45eb95245c2c3d89cfe2c9ce32365b1958e1a745f18a84e4"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TriCityBayRegion.h",
+    "sha256": "bf14accdab6ba883580610e3f5c88ae299bd18f5dcf12cb2f58108223e9e5d4a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TriCityBayTrial.h",
+    "sha256": "f1d1cbb11c176d8a26c6cedacc7341028b4210f5b5818efecd1f93ddc045bbba"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TriCityFacilities.h",
+    "sha256": "b7da69588042ddb098bafcfd348ea5ca634f2a56f06de37ea41e64e679e21270"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TriCityLensDraw.h",
+    "sha256": "350b4ce181ff9b0707382b845291de2a77bea636bf1f7fc5c652095a8095fab3"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TriCityNightSurfaces.h",
+    "sha256": "b62469573b3bf293756ecf2cb23089d461f140a49df2be2c8c478e3ca6995bcb"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TriCityPanorama.h",
+    "sha256": "40622226489c0167bdd180fd3964012570c1d941e773c14a138acdbfc5ee913c"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TriCitySky.hlsl",
+    "sha256": "dfb5293fc520692b30b5b525e3b83cbdce857f59c6c2faf2e10b68c269ec064f"
+  },
+  {
+    "path": "runtime/game-mw13/ported/TunnelAddonLights.h",
+    "sha256": "62e1fa6c673367a8dbeb67725ba7b5485dcc9d6299a3cabbc0f7961b7daec042"
+  },
+  {
+    "path": "runtime/game-mw13/ported/VisibilityFade.h",
+    "sha256": "e4c267561e252ef40328117e062ccd2ce7278a3f6d7fd33af298a4e68522f3d6"
+  },
+  {
+    "path": "runtime/game-mw13/ported/W2CRaceDirectionalTrail.h",
+    "sha256": "75dd0b68a4f26be61dcdbe70680d45b9613253a5924926c269395c8bcf5cd501"
+  },
+  {
+    "path": "runtime/game-mw13/ported/W2CRacePacePolicy.h",
+    "sha256": "1855a5c03b32a60209283acb2fff8e1d66fb1accc909e9151e62dc05468938ee"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WeatherCover.h",
+    "sha256": "250e279d88ddec138d1972a24108ac854c0bb8e2614a81636e1db8af0702d2f8"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WeatherCoverPolicy.h",
+    "sha256": "915a1eef83ecf7f0040812918083a400885cf35f42465f28059258ffeadd17a4"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WeatherZonePolicy.h",
+    "sha256": "d31377b5e7b850f853fe195b2e98935883613aaeee733a2ec751f3c794bf223a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WorldClosureAddon.h",
+    "sha256": "5d855a9dc020f0e7280ba6379fd5138d464e33411a50e08fdd190ce4a9fad421"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WorldLoadReadiness.h",
+    "sha256": "1508800b5c921d7241d2b871dbc787bf9e2a000051592c9453d41566b8dea652"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WorldRaceNavigation.h",
+    "sha256": "ed1827ccba009197b94554cac621870991b980ab66bc8bb6bad9de2a1779cdcf"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WorldRadar.h",
+    "sha256": "4b8f3dcc3cc56b751f6a3acbacb892a2f52f20c7f12f596c693c0169055fc5cc"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WorldRadarPolicy.h",
+    "sha256": "0262d85c33af7384495e2a94a3f213465fce0634fbe45f55d500b7347d0de06a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WorldShadowBridge.h",
+    "sha256": "28a07b9d0f3165547d168f38dbeb18b0551591ddd69bfee796f0c32db07f5b81"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WorldUnitedTrial.h",
+    "sha256": "0ba9216557a5b15a6f40a2671a7994f383f9d5d1e0c75710acfab9f09e9f236e"
+  },
+  {
+    "path": "runtime/game-mw13/ported/WorldVehiclePosition.h",
+    "sha256": "fe325859ef4c6e71e44f3eb01e551e4dd406023d55c1252eca2d3484498a8037"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowBarrierCorridor.h",
+    "sha256": "c813d8cfe5e9134941053262e2db5876cd351998ff215a7fbca1c183658f8c16"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowBranchGraph.h",
+    "sha256": "d3d387ac8d54cad1a062f03db4f9d051021f1b0550ac7f49e6d956c1a0cd01e4"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowBranchPolicy.h",
+    "sha256": "a81c560b65f1575335aedb9ade7ef742cbd0c21344700e5a12fb45b8fff25f07"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowBranches.h",
+    "sha256": "884eb1583f988735370a206cdc9e5127923627c2edab9bc18f397708052d1224"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowClearAim.h",
+    "sha256": "59288605e37410985b35efa1cea0ae1f7f59b02a6deccf765041f7abd59b8a20"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowCurvature.h",
+    "sha256": "ed3e29e12f763627b9a1fa696450d6462c2baab48e202c728d14024b4b397419"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowCurvaturePolicy.h",
+    "sha256": "7e0dfa2965f294e56c1fd81e7c8c1b901a5957fa8e2606a19abe10c6c1d88d5a"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowCustomAI.h",
+    "sha256": "bb19cc756a3a578019df1b1e5159e10603ca9db7593b71faa1f1c6e1f9c15aae"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowCustomGeometry.h",
+    "sha256": "ca525c17f4505ae3f03466e2a41a09e3a2d67cf3cdd1b29500c3a5073a7c28df"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowDriving.h",
+    "sha256": "7cbf297b5986265af9fad005c1c889f21493c8d6e3f45be60839172b249b8db3"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowDrivingPolicy.h",
+    "sha256": "09d51751c59058d3b3bf9e7b76fc0c786deceb131f3e865ee0a78b28502e1578"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowForwardAimPolicy.h",
+    "sha256": "0c1c6635bcd7e6455eaf870abf5e9d7dd97ff538989e2b5bd86d7a1d7648e729"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowProgress.h",
+    "sha256": "201a15f2bd883bb09cc4732be82c42acd9cb5b263f6686775aa6efa0f186c99d"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowProgressPolicy.h",
+    "sha256": "917abe96a42143ed7a42b597b5797948a330a305c2d0f06b688c2d42c96959fd"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowProgressStation.h",
+    "sha256": "716582e2b635262ce94eb1ccdf25b21a005f3530aff9da7bfbcc6ea39317ab6f"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowRacingLine.h",
+    "sha256": "883328ef82eb6d44656878b205ee114d00a7ce8f9aaa64af0690124cbb281675"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowRankingGeometry.h",
+    "sha256": "c4ce5f299c2433c60e69b168aadd3cfcf7b7b5c6ab49ee98e0b0429f0d925d27"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowRecovery.h",
+    "sha256": "41fb33747520884e5463161920fd9581b79840f1e5bba7d900b9dba88ee35f4e"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowRecoveryRoute.h",
+    "sha256": "6ac293e328adec26d4b5161b62f4265ce0e23ae4b29333c6db61f98ec48387e5"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowReferencePolicy.h",
+    "sha256": "53261857d6c8a6be59e7801072bcfe5e18aedac4904f673a3a77aec79a845980"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowRoadAim.h",
+    "sha256": "408f024907a0787a040fe36133cc6a0ebeeed8fd00f0d8f7ce58692f21973fdf"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowTrailAssist.h",
+    "sha256": "fee135de25e56036232dc7a84af7d370cdb21dca61ac12af0300e44bd561abed"
+  },
+  {
+    "path": "runtime/game-mw13/ported/YellowTraversableStep.h",
+    "sha256": "f79d05dd3191f879269c2ef71ae45dee50a95746ca38975077d7de9e021326a1"
+  },
+  {
+    "path": "runtime/integration/MWRaceBarrierPolicy.h",
+    "sha256": "0b7d69c62be2ee65519035d299170fcd6c942da830afe640135089758e41c9ce"
+  },
+  {
+    "path": "runtime/source-format/Bundle.h",
+    "sha256": "ba17a74a210c1072f6b1447483e7f1b378e87891ad6ad3e28db142aa528a974c"
+  },
+  {
+    "path": "runtime/source-format/Cursor.h",
+    "sha256": "a563a5b0279f64674ec7a02fe242975aa8c4120aa5402e3c56d1ffe4e4a9cb83"
+  },
+  {
+    "path": "runtime/source-format/GlobalContext.h",
+    "sha256": "4ce7d618194f23b522ce1b0d648bb88500fadf3098cc4c4f77725aca7aa3ef8e"
+  },
+  {
+    "path": "runtime/source-format/Model.h",
+    "sha256": "ad86fc688b4d96044f8df83af6673cfb1a3a61648b876c18245af8bedcc79b96"
+  },
+  {
+    "path": "runtime/source-format/NativeSequences.h",
+    "sha256": "ee4309699e7fb3f94a146c3cba38eb6044a9a7481b509c3f04e97fc60ab1bf96"
+  },
+  {
+    "path": "runtime/source-format/SourceStore.h",
+    "sha256": "6f8306edaeb3d501bad9c2979c4de8e5574ae3a825dc4f45f94bfc990d64d90f"
+  },
+  {
+    "path": "third_party/lz4/LICENSE",
+    "sha256": "8b58c446121a109ccf32edc094bba3010a3d85e4ee3702950db55e4d3e87736c"
+  },
+  {
+    "path": "third_party/lz4/NOTICE.md",
+    "sha256": "c7caf1878fc845e9f4aa93ffd703bb047ef6950c7c309f655f1d62905777416a"
+  },
+  {
+    "path": "third_party/lz4/lz4.c",
+    "sha256": "9396f7de527bc8435de9c7569fb7998e56545a84b4f3c2d808c0235c01774539"
+  },
+  {
+    "path": "third_party/lz4/lz4.h",
+    "sha256": "26b82efc53d1570f3b54eef02e9c4764c1ad374ff03cac04e2ced5ea4d4c552f"
+  },
+  {
+    "path": "third_party/minhook/AUTHORS.txt",
+    "sha256": "264e92bdf94bf3af4606e05ea725c761c4b362577a5423cf88241eb9c771e5d3"
+  },
+  {
+    "path": "third_party/minhook/LICENSE.txt",
+    "sha256": "4f21f857550d7be854da6ea5f2da4e6775ca4e3fbb535e4f3d961c47d0bf3335"
+  },
+  {
+    "path": "third_party/minhook/include/MinHook.h",
+    "sha256": "d5cf8db333895134398c7f69bac43f232835fda1cccbd86875c654cd69989b23"
+  },
+  {
+    "path": "third_party/minhook/src/buffer.c",
+    "sha256": "e6ec0912f8b017f4d3108d5a50ec972dd4f6991edb9aae5b5748c16f2713db64"
+  },
+  {
+    "path": "third_party/minhook/src/buffer.h",
+    "sha256": "175ec5496c020509cf4c7670322b51b5bcd5b63a345bfefc4a19b43675857fa7"
+  },
+  {
+    "path": "third_party/minhook/src/hde/hde32.c",
+    "sha256": "2dd2e2ed9c76e65daa0c2f6023bc38dc80bc5c62448cfdc65a098be8339a8bde"
+  },
+  {
+    "path": "third_party/minhook/src/hde/hde32.h",
+    "sha256": "754579fbcec5f64fa229646ceecb241c0b7f31c8a0bb12370e604c316c569315"
+  },
+  {
+    "path": "third_party/minhook/src/hde/hde64.c",
+    "sha256": "a49af94bad8e43242828a08e5f9f2182a9acd4f8dbc6846847a296f796975512"
+  },
+  {
+    "path": "third_party/minhook/src/hde/hde64.h",
+    "sha256": "ffee8c552a9010cadd3b3bc07c0f82e9b5b681b13982fb559a227bf287009fc9"
+  },
+  {
+    "path": "third_party/minhook/src/hde/pstdint.h",
+    "sha256": "975488009779ea99c7e04b83a160397d5cd7195cb5bf6ad79180805f756c7d00"
+  },
+  {
+    "path": "third_party/minhook/src/hde/table32.h",
+    "sha256": "1ad9f42b009e839457eb1d78e790f32903d6c66a5f64980da90c0843f9cf5951"
+  },
+  {
+    "path": "third_party/minhook/src/hde/table64.h",
+    "sha256": "769ffac902895554ae0709686a94688204cc7dd975504f71d1ba58a17485d716"
+  },
+  {
+    "path": "third_party/minhook/src/hook.c",
+    "sha256": "c6eec4f8dc5fb6513347c3f44fbdb25ca0bba7a2bcbe141d238c7da97094cd9d"
+  },
+  {
+    "path": "third_party/minhook/src/trampoline.c",
+    "sha256": "58ae2dcc65317983535963654bb10a4398dae4a90da08af1007ab1dcf0db82a9"
+  },
+  {
+    "path": "third_party/minhook/src/trampoline.h",
+    "sha256": "c93c66f8db04561f3345835f1185451f61043c1549e33425d87af86448580379"
+  },
+  {
+    "path": "third_party/nlohmann/LICENSE.MIT",
+    "sha256": "6f48a03625699eea99e599744efea0bf9c9dd67a669e65554df1cd726b8a2477"
+  },
+  {
+    "path": "third_party/nlohmann/NOTICE.md",
+    "sha256": "f579e8266d753f26210c88d45efc39039118de3d8b5da5ac2f0c55cc4dc1d43d"
+  },
+  {
+    "path": "third_party/nlohmann/json.hpp",
+    "sha256": "5b4f1bd1a2855a7f9a1eb88b743c8530d08d10ae35fc1fc06eb5c4b134336bae"
+  },
+  {
+    "path": "third_party/unicorn/COPYING",
+    "sha256": "6f04ae8364d0079a192b14635f4b1da294ce18724c034c39a6a41d1b09df6100"
+  },
+  {
+    "path": "third_party/unicorn/SOURCE.txt",
+    "sha256": "ad5e0cc659ac5590650bbe51167add08b109e65c89670b9c6b251fb8df82c1f2"
+  },
+  {
+    "path": "third_party/w2c-resident/w2c_page_ipc.h",
+    "sha256": "4b5a6be6fb1fca0b786d2ea6f1d9b2ff3c3b12eebeb292506a81b233e6f105a8"
+  },
+  {
+    "path": "third_party/w2c-resident/w2c_resident_cache.h",
+    "sha256": "b41a3b1934e6aeb6e54ce0e26adbb4769a109e379615be3245c4f46d9c24a510"
+  },
+  {
+    "path": "tools/BakeRc7Geometry.cpp",
+    "sha256": "fc02b900a551d9f7b8bdea2fd9bb37de1540f61ee54b63174a3eda7cdb72df71"
+  },
+  {
+    "path": "tools/Build-PublicConverterDesktop.ps1",
+    "sha256": "08d4179beff5e3b5d2d0b4fbf318bbe5dcafb557cbb83d848da7e38b6687c04e"
+  },
+  {
+    "path": "tools/build_public_camera_decoder.py",
+    "sha256": "a56c2458098ebc61812f3c6101f06eaa13b595a1c6ff0fb17603bfac79796604"
+  },
+  {
+    "path": "tools/build_public_city_coverage.py",
+    "sha256": "1c5a9306cc31891075948e50a8886d6b95796fa15568a30dd8ea30792da9d5de"
+  },
+  {
+    "path": "tools/inspect_raw_models.py",
+    "sha256": "9567e310e8f07be60963e4c65cdeee6e2804d91ef6282eb5f3a09432e7371018"
+  },
+  {
+    "path": "tools/package_release.py",
+    "sha256": "4e129c04e9f140897af0fc5fb5e47c957d83a054bdae256a024bb8d4f88a12fa"
+  },
+  {
+    "path": "tools/prepare_public_breaker_inputs.py",
+    "sha256": "2e8745fa4e60351759d9a6ad306d5fce1607ada64375a1b02404835ec2d2bf08"
+  },
+  {
+    "path": "tools/setup_sourceworld.py",
+    "sha256": "6aea9347c4d9750382b58ee1f0999b8f7c04634b340acca6e651ab310d145391"
+  },
+  {
+    "path": "tools/sourceworld.lock.json",
+    "sha256": "63c609aaae5691728fb136abe5dbfde533ee1f56959ba0af083abaffcfc30f28"
+  },
+  {
+    "path": "tools/verify_public_converter_zip.py",
+    "sha256": "e05b8f56e53dab6c6c5b26daefdd3b9075b8c38739c333d9cad05fb7ed938636"
+  }
+]

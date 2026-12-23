@@ -1,0 +1,12 @@
+ZL World Editor includes the road network builder from FRS World Editor MW,
+adapted by Zakkey250 from FRSWorldEditor by chrystianfarias.
+https://github.com/chrystianfarias/FRSWorldEditor
+
+The FRS road builder is distributed under CC BY-NC 4.0. ZL World Editor
+includes the FRS World Editor MW RoadNetwork.cpp and builds it
+as part of the editor. The build ships it inside the Windows application
+bundle. ZL adapts its project data, materials and UI to the road builder.
+
+This distribution also includes the geometry routines from src/io/CollisionEdit.cpp
+for floors, walls and strips under the same license. The adapted RoadNetwork
+exposes cross-sections to the roadside grid and shares compatible two-arm joins.

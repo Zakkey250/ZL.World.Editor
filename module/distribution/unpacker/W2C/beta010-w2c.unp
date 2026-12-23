@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "beta010-w2c",
+  "name": "Beta 0.1.0 W2C",
+  "sourceGame": "w2c",
+  "format": "nfs.w2c.beta010.ir@1",
+  "executable": "Beta010Module.exe"
+}

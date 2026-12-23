@@ -29,6 +29,12 @@ Run the **Integrated Setup** on Windows x64. Open the editor from the Start menu
 
 P52 users can upgrade from **Check for Updates** on the start screen. Choose **Integrated Setup** to install the complete Beta module set. The installation includes `EXPORT-AUTOMATION.md` for Codex and command-line workflows. MapNG imports GLB meshes. For a Citystate Metropolis `.cmworld` snapshot, extract `scene.glb` to import its static geometry.
 
+## ソースと共同開発 / Source code and contributions
+
+アプリ本体とネイティブモジュールをこのリポジトリで公開しています。W2C / Undercover Betaのアダプターとエンジンソースも参照できます。日本語・英語のIssueやPull Requestを歓迎します。 / The app, native modules, and W2C / Undercover Beta adapter and engine sources are available here. Contributions are welcome in Japanese and English.
+
+[開発ビルド / Build from source](docs/BUILD.md) · [貢献ガイド / Contributing](CONTRIBUTING.md) · [モジュール仕様 / Module protocol](MODULES.md)
+
 ## サポート / Support
 
 不具合の報告には、エディタの版、原本のゲーム・エディション、操作手順、期待した結果、実際の結果を添えてください。 / Include the editor version, source game and edition, reproduction steps, and expected and actual results. [Issues](https://github.com/Zakkey250/ZL.World.Editor/issues)

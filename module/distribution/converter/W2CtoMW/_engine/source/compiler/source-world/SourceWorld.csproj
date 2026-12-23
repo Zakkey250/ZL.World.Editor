@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>Exe</OutputType><TargetFramework>net11.0</TargetFramework>
+  <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+  <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  <UseSharedCompilation>false</UseSharedCompilation>
+ </PropertyGroup>
+ <ItemGroup><Compile Include="Program.cs"/><Compile Include="SourceExport.cs"/><Compile Include="UndercoverExport.cs"/><Compile Include="WorldUnitedExport.cs"/><Compile Include="../target-mw/Program.cs" Link="TargetImport.cs"/><ProjectReference Include="vendor/Common/Common.csproj"/></ItemGroup>
+</Project>

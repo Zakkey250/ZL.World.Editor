@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ZL World Editor</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head><body>
+<canvas id="viewport" aria-label="3D ワールド編集ビュー" tabindex="0"></canvas>
+<canvas id="gizmo" aria-hidden="true"></canvas>
+<div id="box-select" hidden></div>
+<header class="top glass"><button class="brand-mark" id="home-menu" title="スタートメニュー" aria-label="スタートメニュー">ZL</button><strong>World Editor</strong><span class="divider"></span><button id="project-menu" title="プロジェクト設定"><span id="project-name">Seabrook Coast</span><i data-i="chevron-down"></i></button><span id="dirty" title="未保存" hidden>●</span></header>
+<div class="navigator"><button id="map-toggle" class="map-heading" title="ミニマップを開閉" aria-expanded="true"><i data-i="map-pin"></i> ナビゲーター <span>⌄</span></button><canvas id="minimap" width="324" height="166" aria-label="ミニマップで移動"></canvas><button id="map-size" aria-label="ナビゲーターのサイズを調整" title="ドラッグまたは左右キーでサイズ変更"></button></div>
+<nav id="layers" class="glass" aria-label="表示レイヤー"></nav>
+<aside id="change-dock" class="glass" aria-label="編集先レイヤー" hidden></aside>
+<div id="notification" role="status" hidden></div><div id="measurement" hidden></div>
+<div class="camera-strip glass"><button id="north" title="北を上に向ける"><em>N</em><b id="needle">▲</b></button><span></span><button id="game-preview" title="ゲーム表示（純正の可視区画とワールドアニメーション）" aria-label="ゲーム表示" aria-pressed="false" hidden><i data-i="crosshair"></i></button><button id="projection" title="透視投影を切替 (P)" aria-label="透視投影" aria-pressed="false"><i data-i="box"></i></button><button id="top-view" title="真上から表示"><i data-i="grid-2x2"></i></button><button id="zoom-in" title="拡大"><i data-i="plus"></i></button><button id="zoom-out" title="縮小"><i data-i="minus"></i></button><button id="frame" title="全体を表示 (Home)"><i data-i="focus"></i></button></div>
+<div id="game-view-state" class="glass" hidden><span>ゲーム表示</span><button id="game-launch" title="参照元のゲームを起動します">実ゲームを開く</button></div>
+<div id="drawers"></div>
+<div id="floating-properties"></div>
+<div class="dock glass"><div class="actions"><button id="game-export" class="labeled-action" title="ゲームに書き出し" aria-expanded="false"><i data-i="arrow-up-right"></i><span>ゲームに書き出し</span></button><button id="game-open" class="labeled-action" title="ゲームフォルダから開く"><i data-i="folder-open"></i><span>ゲームフォルダから開く</span></button><b></b><button id="open" title="プロジェクトを開く (Ctrl+O)"><i data-i="folder-open"></i></button><button id="save" title="保存 (Ctrl+S)"><i data-i="save"></i></button><b></b><button id="undo" title="元に戻す (Ctrl+Z)"><i data-i="undo-2"></i></button><button id="redo" title="やり直し (Ctrl+Y)"><i data-i="redo-2"></i></button></div>
+<nav id="tabs" aria-label="編集ツール"></nav><div class="actions end"><button id="project-cm" class="labeled-action" title="Citystate Metropolisに投影する" hidden><i data-i="arrow-up-right"></i><span>Citystate Metropolisに投影する</span></button><button id="start-home" title="起動メニューに戻る"><i data-i="house"></i></button><button id="select" title="選択・編集 (V)"><i data-i="mouse-pointer-2"></i></button><button id="help" title="操作ガイド"><i data-i="circle-help"></i></button></div></div>
+<footer><span><i class="live"></i> WebGL 2</span><b></b><span id="stats"></span><span id="streaming" role="status" hidden></span><span class="hint" id="hint"></span><span class="coords" id="coord">X 0.0　Z 0.0</span><b></b><span id="scale"></span></footer>
+<dialog id="guide"><h2>操作ガイド</h2><p>左クリックで配置を確定します。選択ツールでは、配置物や道路をクリックすると編集項目が開きます。</p><dl><dt>WASD / Q・E</dt><dd>移動 / 左右に回転</dd><dt>PgUp / PgDn</dt><dd>敷設・線引きの高さを ±0.5 m（Shift で ±5 m）</dd><dt>X / Z</dt><dd>上昇 / 下降（下限 −100 m）</dd><dt>Ctrl+D</dt><dd>その場で複製</dd><dt>Shift</dt><dd>カメラ移動と回転を加速</dd><dt>右ドラッグ / 中ドラッグ</dt><dd>移動 / 回転</dd><dt>ホイール / Home</dt><dd>ズーム / 全体表示</dd><dt>Esc / 右クリック</dt><dd>作業中の配置を取り消す</dd><dt>V / R / Delete</dt><dd>選択 / 回転 / 選択物を削除</dd><dt>Ctrl+Z / Ctrl+Y</dt><dd>元に戻す / やり直し</dd></dl><button autofocus>閉じる</button></dialog>
+<aside class="panel options texture-card" id="material-editor" aria-label="選択メッシュのテクスチャ" hidden><div class="texture-title"><h2>テクスチャ</h2><button id="material-close" aria-label="テクスチャカードを閉じる">×</button></div><div id="material-fields"></div></aside>
+<dialog id="start-menu" aria-labelledby="start-title">
+ <header class="start-heading"><span class="brand-mark" aria-hidden="true">ZL</span><h1 id="start-title">World Editor</h1><button id="start-close" type="button" aria-label="閉じる"><i data-i="x"></i></button></header>
+ <div class="start-grid">
+  <button type="button" data-start="new"><i data-i="file-plus-2"></i><span>新規作成</span></button>
+  <button type="button" data-start="folder"><i data-i="folder-open"></i><span>ゲームフォルダから開く</span></button>
+  <button type="button" data-start="games" aria-expanded="false" aria-controls="start-games"><i data-i="box"></i><span>設定済みゲームから開く</span></button>
+  <button type="button" data-start="project"><i data-i="layers"></i><span>プロジェクトから開く</span></button>
+  <button type="button" data-start="generate"><i data-i="arrow-up-right"></i><span>プロジェクトから新しいゲームを生成する</span></button>
+  <button type="button" data-start="modules"><i data-i="boxes"></i><span>抽出・変換モジュール</span></button>
+  <button type="button" data-start="plugins"><i data-i="box"></i><span>プラグイン</span></button>
+  <button type="button" data-start="updates"><i data-i="arrow-down-to-line"></i><span>アップデートチェック</span></button>
+  <button type="button" data-start="support"><i data-i="arrow-up-right"></i><span>開発支援</span></button>
+ </div>
+ <section id="start-games" hidden aria-label="設定済みゲーム"></section>
+ <footer class="start-footer"><label for="start-language" data-text="language">言語設定</label><select id="start-language"><option value="ja">日本語</option><option value="en">English</option></select><button type="button" data-start="personalFolder" class="start-personal-folder"><span>個人設定フォルダを開く</span></button></footer>
+ <p id="start-status" role="status" hidden></p>
+</dialog>
+<dialog id="modules-dialog" class="project-options extension-panel" aria-labelledby="modules-title">
+ <h2 id="modules-title">抽出・変換モジュール</h2>
+ <fieldset id="modules-controls">
+  <div class="module-folder">
+   <p id="modules-root" class="module-path" hidden></p>
+   <div class="module-actions">
+    <button type="button" id="modules-folder">モジュールフォルダーを開く</button>
+    <button type="button" id="modules-reload">再読み込み</button>
+   </div>
+  </div>
+  <p>抽出結果のフォルダーは、変換時に再利用できます。</p>
+  <div class="module-row">
+   <label for="module-unpacker">抽出器</label>
+   <select id="module-unpacker" disabled></select>
+   <button type="button" id="module-run-unpacker" disabled>抽出を実行…</button>
+   <p id="module-unpacker-info" class="module-info" hidden></p>
+  </div>
+  <div class="module-row">
+   <label for="module-converter">変換器</label>
+   <select id="module-converter" disabled></select>
+   <button type="button" id="module-run-converter" disabled>変換を実行…</button>
+   <p id="module-converter-info" class="module-info" hidden></p>
+  </div>
+  <details id="modules-issues" class="extension-issues" hidden>
+   <summary>読み込めなかったモジュール</summary>
+   <ul></ul>
+  </details>
+ </fieldset>
+ <p id="modules-status" class="extension-status" role="status" hidden></p>
+ <div class="module-actions">
+  <button type="button" id="modules-cancel" hidden>実行を中止</button>
+  <button type="button" id="modules-close">閉じる</button>
+ </div>
+</dialog>
+<dialog id="plugins-dialog" class="project-options extension-panel" aria-labelledby="plugins-title">
+ <h2 id="plugins-title">プラグイン</h2>
+ <fieldset id="plugins-controls">
+  <div class="module-folder">
+   <p id="plugins-root" class="module-path" hidden></p>
+   <div class="module-actions">
+    <button type="button" id="plugins-folder">プラグインフォルダーを開く</button>
+    <button type="button" id="plugins-reload">再読み込み</button>
+   </div>
+  </div>
+  <div class="module-row">
+   <label for="module-plugin">プラグイン</label>
+   <select id="module-plugin" disabled></select>
+   <button type="button" id="module-run-plugin" disabled>プラグインを実行…</button>
+   <p id="module-plugin-info" class="module-info" hidden></p>
+  </div>
+  <details id="plugins-issues" class="extension-issues" hidden>
+   <summary>読み込めなかったプラグイン</summary>
+   <ul></ul>
+  </details>
+ </fieldset>
+ <p id="plugins-status" class="extension-status" role="status" hidden></p>
+ <div class="module-actions">
+  <button type="button" id="plugins-cancel" hidden>実行を中止</button>
+  <button type="button" id="plugins-close">閉じる</button>
+ </div>
+</dialog>
+<dialog id="page-export"><form method="dialog"><h2>W2C セクション出力</h2><p>選択中のメッシュをワールド座標で出力します。対象の W2C 世代から不透明マテリアルを1つ指定してください。</p><label>セクション番号 <input name="section" type="number" value="60000" min="0" max="65535" required></label><label>材質名 / 8桁ハッシュ <input name="material" value="ARC_CONCRETE_CLEAN_05_D" required></label><p>続いて World フォルダーの L5RA.w2i と保存先を選びます。</p><button value="ok">出力</button><button value="cancel" formnovalidate>キャンセル</button></form></dialog>
+<script type="module" src="editor.js"></script></body></html>

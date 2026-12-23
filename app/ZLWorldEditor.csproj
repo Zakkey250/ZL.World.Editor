@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+    <AssemblyName>ZL World Editor</AssemblyName><PlatformTarget>x64</PlatformTarget>
+    <Product>ZL World Editor</Product><Version>0.1.0-preview.53</Version>
+    <ApplicationIcon>assets\ZLWorldEditor.ico</ApplicationIcon>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Formats/*.cs" />
+    <ProjectReference Include="../core/ZL.World.Core.csproj" />
+
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4314.35" />
+    <Content Include="web\**"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory><CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory></Content>
+    <Content Include="blender\*.py"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory><CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory></Content>
+    <Content Include="release-links.json"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory><CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory></Content>
+    <Content Include="..\loader\compile_assembly.py;..\loader\hpr_project.py;..\loader\editor_mesh.py;..\loader\stock_rockport.py;..\loader\ug2_scene.py;..\loader\bayview_environment.py;..\loader\prop_attributes.py;..\loader\mw_attribute_hash.py;..\loader\kanto_materials.py;..\loader\kanto_props.py" Link="loader\%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory><CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+  <Target Name="UseOnlyWinFormsWebView" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup><Reference Remove="@(Reference)" Condition="'%(Filename)' == 'Microsoft.Web.WebView2.Wpf'" /></ItemGroup>
+  </Target>
+  <ItemGroup>
+    <Content Include="..\MODULES.md;..\PERSONAL-SETTINGS.md;..\WORLD-PIPELINE.md" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <Content Include="..\docs\design\world-export-concept.png" Link="docs\design\world-export-concept.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <Content Include="..\module\distribution\**" Link="module\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <Content Remove="..\module\distribution\unpacker\W2C\beta010-*" Condition="!Exists('..\module\distribution\unpacker\W2C\Beta010Module.exe')" />
+    <Content Remove="..\module\distribution\unpacker\Undercover\beta010-*" Condition="!Exists('..\module\distribution\unpacker\Undercover\Beta010Module.exe')" />
+    <Content Remove="..\module\distribution\converter\W2CtoMW\beta010-*" Condition="!Exists('..\module\distribution\converter\W2CtoMW\Beta010Module.exe')" />
+    <Content Remove="..\module\distribution\converter\UndercovertoMW\beta010-*" Condition="!Exists('..\module\distribution\converter\UndercovertoMW\Beta010Module.exe')" />
+    <Content Include="..\module\bin\$(Configuration)\net8.0\$(RuntimeIdentifier)\ZL.Native.World.Module.dll" Link="module\runtime\ZL.Native.World.Module.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+  </ItemGroup>
+  <Target Name="BuildWorldModule" BeforeTargets="PrepareForBuild">
+    <MSBuild Projects="..\module\ZL.Native.World.Module.csproj" Targets="Restore;Build" Properties="Configuration=$(Configuration)" />
+  </Target>
+  <Import Project="..\road-builder\FrsRoadBuilder.targets" />
+</Project>

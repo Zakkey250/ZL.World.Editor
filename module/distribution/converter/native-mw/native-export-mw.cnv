@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "native-export-mw",
+  "name": "ZL Native mw",
+  "sourceGame": "any",
+  "targetGame": "mw",
+  "format": "zl-project@1",
+  "requiresTarget": true,
+  "projectExport": true,
+  "managedAssembly": "runtime/ZL.Native.World.Module.dll"
+}

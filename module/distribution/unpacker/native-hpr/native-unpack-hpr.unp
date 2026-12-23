@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "native-unpack-hpr",
+  "name": "ZL Native hpr",
+  "sourceGame": "hpr",
+  "format": "zl-world-mesh@1",
+  "managedAssembly": "runtime/ZL.Native.World.Module.dll"
+}

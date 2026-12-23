@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AssemblyName>ZL.World.Core</AssemblyName><NuGetAudit>false</NuGetAudit><Version>0.1.0-preview.35</Version></PropertyGroup>
+ <ItemGroup><Compile Include="../app/Formats/*.cs" Link="Formats/%(Filename)%(Extension)"/><EmbeddedResource Include="../app/Formats/ModelClassifications.json" LogicalName="ZL.ModelClassifications.json"/><EmbeddedResource Include="../app/Formats/PackedModelSelection.gz" LogicalName="ZL.PackedModelSelection.gz"/></ItemGroup>
+</Project>

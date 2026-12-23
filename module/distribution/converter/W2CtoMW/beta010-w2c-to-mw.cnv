@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "beta010-w2c-to-mw",
+  "name": "Beta 0.1.0 W2CtoMW",
+  "sourceGame": "w2c",
+  "format": "nfs.w2c.beta010.ir@1",
+  "executable": "Beta010Module.exe",
+  "targetGame": "mw",
+  "requiresTarget": true,
+  "requirements": [
+    {
+      "id": "beta-support",
+      "name": "Beta 0.1.0 support resources",
+      "required": true,
+      "purpose": "Beta converter's matching Carbon pursuit/material and Undercover packs",
+      "alternatives": [
+        {
+          "id": "beta010-packs",
+          "name": "Beta 0.1.0 Resources",
+          "kind": "resource-pack",
+          "files": [
+            {
+              "path": "Resources/Carbon.w2pack",
+              "sha256": [
+                "9e9218833ac3ae7c0863d273fdfc8a773f5329ae45349a94db8e3484ac66ba5a"
+              ]
+            },
+            {
+              "path": "Resources/Undercover.w2pack",
+              "sha256": [
+                "7309ce1f1c6024d08c92a182aa833322f3993013b1b1d43d39de25dbebf5f034"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

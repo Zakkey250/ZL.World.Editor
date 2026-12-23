@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "beta010-undercover",
+  "name": "Beta 0.1.0 Undercover",
+  "sourceGame": "undercover",
+  "format": "nfs.undercover.beta010.ir@1",
+  "executable": "Beta010Module.exe"
+}

@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "native-unpack-undercover",
+  "name": "ZL Native undercover",
+  "sourceGame": "undercover",
+  "format": "zl-world-mesh@1",
+  "managedAssembly": "runtime/ZL.Native.World.Module.dll"
+}

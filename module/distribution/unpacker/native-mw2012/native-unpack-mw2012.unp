@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "native-unpack-mw2012",
+  "name": "ZL Native mw2012",
+  "sourceGame": "mw2012",
+  "format": "zl-world-mesh@1",
+  "managedAssembly": "runtime/ZL.Native.World.Module.dll"
+}
